@@ -1,0 +1,3522 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué estrategia de manejo de riesgos implica descontinuar el uso de un software vulnerable?",
+    "options": [
+      "a) Evitar el riesgo",
+      "b) Ignorar el riesgo",
+      "c) Mitigar el riesgo",
+      "d) Aceptar el riesgo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Descontinuar la actividad o el software es la forma de eliminar la posibilidad de que el riesgo ocurra, lo cual se define como evitarlo. [cite: 2, 3]"
+  },
+  {
+    "id": 2,
+    "question": "¿Qué actividad inicial se realiza en la gestión de configuraciones de software (SMC)?",
+    "options": [
+      "a) Identificación de artículos de configuración",
+      "b) Registro de solicitudes de cambio",
+      "c) Análisis de vulnerabilidades",
+      "d) Auditorías técnicas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El primer paso en la gestión de configuraciones es identificar qué elementos o artículos serán controlados. [cite: 7, 8]"
+  },
+  {
+    "id": 3,
+    "question": "¿Qué permite el modelado de amenazas durante el desarrollo de software?",
+    "options": [
+      "a) Evitar revisiones manuales",
+      "b) Identificar problemas de seguridad en diseño",
+      "c) Aumentar el tiempo de desarrollo",
+      "d) Ignorar vulnerabilidades de baja probabilidad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El modelado de amenazas es una técnica que ayuda a encontrar fallas de seguridad desde la etapa de diseño del software. [cite: 12, 14]"
+  },
+  {
+    "id": 4,
+    "question": "Una aplicación LAMP ha personalizado las pantallas de error y gestiona errores de manera correcta... ¿qué requerimiento de seguridad se está cumpliendo?",
+    "options": [
+      "a) Requerimiento de manejo de sesión",
+      "b) Requerimiento de seguimiento",
+      "c) Requerimiento de gestión de cambio",
+      "d) Requerimientos de manejo de configuraciones",
+      "e) Requerimientos de manejo de errores",
+      "f) Requerimientos de confidencialidad"
+    ],
+    "correctAnswer": 4,
+    "explanation": "La gestión adecuada de los mensajes para que no revelen detalles internos corresponde a los requerimientos de manejo de errores. [cite: 17, 23]"
+  },
+  {
+    "id": 5,
+    "question": "¿Qué tipo de agente de amenaza se identifica cuando un usuario descubre accidentalmente un descueto del 100% interactuando normalmente?",
+    "options": [
+      "a) Amenaza interna",
+      "b) Hacktivista",
+      "c) Cracker",
+      "d) Hacker",
+      "e) Descubridor accidental",
+      "f) Script kiddies"
+    ],
+    "correctAnswer": 4,
+    "explanation": "Se define como descubridor accidental a quien halla una vulnerabilidad sin tener una intención previa de atacar. [cite: 25, 30]"
+  },
+  {
+    "id": 6,
+    "question": "¿Qué medida ayuda a prevenir ataques de inyección SQL al manejar las entradas de los usuarios?",
+    "options": [
+      "a) Uso de cifrado de datos",
+      "b) Validación de entrada",
+      "c) Uso de consultas parametrizadas",
+      "d) Codificación de contraseñas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El uso de consultas parametrizadas asegura que los datos del usuario se traten como parámetros y no como código ejecutable. [cite: 32, 35]"
+  },
+  {
+    "id": 7,
+    "question": "¿Qué se recomienda al realizar validación de entradas para evitar ataques de inyección?",
+    "options": [
+      "a) No validar entradas de usuarios",
+      "b) Validar sólo en el cliente",
+      "c) Validar tanto en cliente como en servidor",
+      "d) Validar sólo en el servidor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Es una mejor práctica validar en ambos lados para mejorar la experiencia de usuario y garantizar la seguridad. [cite: 37, 40]"
+  },
+  {
+    "id": 8,
+    "question": "¿Cómo se deben proteger las herramientas de seguridad?",
+    "options": [
+      "a) Con un firewall",
+      "b) Con políticas claras sobre su uso",
+      "c) Configurando alertas automáticas",
+      "d) Utilizando una contraseña fuerte"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La protección de las herramientas de seguridad se basa en establecer políticas claras para su correcta gestión. [cite: 42, 44]"
+  },
+  {
+    "id": 9,
+    "question": "¿Qué clasifica la 'explotabilidad' en el modelo DREAD?",
+    "options": [
+      "a) El tipo de tecnología utilizada",
+      "b) La facilidad de explotar la amenaza",
+      "c) El número de sistemas afectados",
+      "d) La visibilidad de la amenaza"
+    ],
+    "correctAnswer": 1,
+    "explanation": "DREAD utiliza el criterio de explotabilidad para medir qué tan sencillo es llevar a cabo el ataque. [cite: 47, 49]"
+  },
+  {
+    "id": 10,
+    "question": "En un esquema de base de datos primario-secundario / maestro-esclavo, ¿qué se busca lograr?",
+    "options": [
+      "a) Seguridad",
+      "b) Confidencialidad",
+      "c) Disponibilidad",
+      "d) Integridad",
+      "e) Elasticidad",
+      "f) Desempeño"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Este esquema se utiliza principalmente para asegurar que el servicio continúe disponible si el nodo primario falla. [cite: 52, 56]"
+  },
+  {
+    "id": 11,
+    "question": "¿Qué pueden hacer los hackers con las vulnerabilidades del software de base de datos?",
+    "options": [
+      "a) Mejorar la funcionalidad",
+      "b) Evitar que se ejecuten parches",
+      "c) Hacer que el software sea más eficiente",
+      "d) Encontrar y apuntar a vulnerabilidades"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los atacantes buscan activamente fallas en el software para explotarlas y comprometer la información. [cite: 60, 64]"
+  },
+  {
+    "id": 12,
+    "question": "¿Qué mejoran las aplicaciones web de acceso restringido?",
+    "options": [
+      "a) Gestiones internas en una empresa",
+      "b) Productos en línea",
+      "c) Sitios web personalizados",
+      "d) A cualquier usuario de internet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Las aplicaciones con acceso restringido están diseñadas para facilitar procesos y gestiones privadas dentro de las organizaciones. [cite: 65, 66]"
+  },
+  {
+    "id": 13,
+    "question": "¿Cuál es el objetivo de un ataque de validación de entrada?",
+    "options": [
+      "a) Contraseñas seguras",
+      "b) Acceso de administrador",
+      "c) Inyectar una entrada maliciosa (en un sistema)",
+      "d) Optimizar el rendimiento"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El propósito es aprovechar la falta de filtros para introducir datos que alteren el flujo normal del sistema. [cite: 70, 73]"
+  },
+  {
+    "id": 14,
+    "question": "Reforzar la validación de entrada y usar consultas parametrizadas impide que se materialice la amenaza de 'Diseño inseguro'.",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 0,
+    "explanation": "Es falso, ya que estas medidas previenen ataques de Inyección, pero el Diseño Inseguro es una categoría distinta que requiere otros controles. [cite: 75, 77]"
+  },
+  {
+    "id": 15,
+    "question": "Realizar una lista blanca de rutas y deshabilitar redirecciones HTTP previene la 'Falsificación de solicitudes del lado del servidor' (SSRF).",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 1,
+    "explanation": "Verdadero. Limitar las peticiones a destinos confiables es una defensa efectiva contra ataques SSRF. [cite: 79, 82]"
+  },
+  {
+    "id": 16,
+    "question": "¿Qué tipo de amenaza ocurre cuando se sobreescribe la dirección de retorno en la memoria inyectando una carga maliciosa?",
+    "options": [
+      "a) Inyección SQL",
+      "b) Desbordamiento de búfer (Buffer Overflow)",
+      "c) Denegación de servicio",
+      "d) Phishing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La descripción técnica de sobreescribir registros de memoria y direcciones de retorno corresponde a un desbordamiento de búfer. [cite: 83, 84]"
+  },
+  {
+    "id": 17,
+    "question": "Considerando una aplicación con validación de entrada pobre que no elimina caracteres especiales, ¿qué amenazas podrían considerarse?",
+    "options": [
+      "a) Mensajes de error detallados",
+      "b) Fuerza bruta",
+      "c) Robo de sesión",
+      "d) XSS (Cross-Site Scripting)",
+      "e) Falsificación de solicitudes del lado del servidor",
+      "f) Inyección SQL"
+    ],
+    "correctAnswer": 5,
+    "explanation": "La falta de literalización o eliminación de caracteres especiales en entradas es la causa principal de la Inyección SQL. [cite: 89, 95]"
+  },
+  {
+    "id": 18,
+    "question": "Un atacante se aprovecha de un cifrado débil para proteger datos en una aplicación móvil. ¿A qué vulnerabilidad corresponde?",
+    "options": [
+      "a) Autenticación insegura",
+      "b) Configuración incorrecta de seguridad",
+      "c) Validación insuficiente",
+      "d) Criptografía insuficiente"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El uso de algoritmos de cifrado obsoletos o débiles se clasifica como criptografía insuficiente. [cite: 96, 101]"
+  },
+  {
+    "id": 19,
+    "question": "En una aplicación móvil, los datos sensibles se almacenan en un directorio público. ¿Qué vulnerabilidad está presente?",
+    "options": [
+      "a) Autenticación insegura",
+      "b) Protección binaria",
+      "c) Comunicación insegura",
+      "d) Almacenamiento inseguro de datos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Guardar información crítica en áreas accesibles a otros usuarios o apps es un fallo de almacenamiento de datos. [cite: 102, 107]"
+  },
+  {
+    "id": 20,
+    "question": "Un atacante explota una vulnerabilidad en una biblioteca de software externa. ¿A qué vulnerabilidad se refiere?",
+    "options": [
+      "a) Almacenamiento inseguro de datos",
+      "b) Autenticación insegura",
+      "c) Criptografía insuficiente",
+      "d) Seguridad inadecuada de la cadena de suministro"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Las vulnerabilidades en componentes o bibliotecas de terceros comprometen la cadena de suministro del software. [cite: 108, 113]"
+  },
+  {
+    "id": 21,
+    "question": "No validar correctamente las entradas de los usuarios permitiendo Inyección SQL indica una:",
+    "options": [
+      "a) Autenticación insegura",
+      "b) Protección binaria insuficiente",
+      "c) Comunicación insegura",
+      "d) Validación insuficiente"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La causa raíz de este ataque es que la aplicación no realiza una validación exhaustiva de los datos recibidos. [cite: 114, 119]"
+  },
+  {
+    "id": 22,
+    "question": "¿Qué control garantiza la integridad de la aplicación evitando modificaciones en el código original?",
+    "options": [
+      "a) MASVS-AUTH",
+      "b) MASVS-NETWORK",
+      "c) MASVS-DEVOPS",
+      "d) MASVS-RESILIENCE",
+      "e) MASVS-CRYPTO",
+      "f) MASVS-STORAGE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El estándar MASVS-RESILIENCE se enfoca en hacer la aplicación resistente a modificaciones y análisis dinámicos. [cite: 120, 125]"
+  },
+  {
+    "id": 23,
+    "question": "Un atacante aplica ingeniería inversa para autorizar una licencia con una declaración de éxito estática. ¿Qué amenaza describe?",
+    "options": [
+      "a) Autenticación / autorización insegura",
+      "b) Comunicación insegura",
+      "c) Protecciones binarias insuficientes",
+      "d) Verificación de entrada / salida insuficiente",
+      "e) Uso inadecuado de credenciales"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La posibilidad de alterar el binario para saltarse controles refleja una falta de protecciones binarias adecuadas. [cite: 128, 136]"
+  },
+  {
+    "id": 24,
+    "question": "¿Cómo ayuda la API Gateway a mejorar la seguridad?",
+    "options": [
+      "a) Permitiendo accesos no autenticados",
+      "b) Filtrando las solicitudes maliciosas y realizando validaciones",
+      "c) No tiene impacto en la seguridad",
+      "d) Proporcionando múltiples puntos de entrada"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La API Gateway centraliza la seguridad filtrando tráfico malicioso y validando peticiones antes de pasarlas a los servicios. [cite: 140, 142]"
+  },
+  {
+    "id": 25,
+    "question": "¿Qué se debe hacer para proteger las APIs de posibles ataques DDoS?",
+    "options": [
+      "a) Permitir solicitudes ilimitadas",
+      "b) Configurar una API Gateway con limitación de velocidad",
+      "c) No permitir ningún tipo de autenticación",
+      "d) Evitar el uso de encriptación TLS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Establecer límites de velocidad (rate limiting) impide que un atacante sature la API con solicitudes masivas. [cite: 145, 147]"
+  },
+  {
+    "id": 26,
+    "question": "Un servicio API con un mecanismo de autenticación débil sufre de:",
+    "options": [
+      "a) Autenticación rota",
+      "b) Consumo de recursos sin restricción",
+      "c) Acceso no autorizado a flujos sensibles",
+      "d) Autorización de nivel de propiedad rota"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La vulnerabilidad que permite accesos no autorizados por fallos en la verificación de identidad es la autenticación rota. [cite: 150, 152]"
+  },
+  {
+    "id": 27,
+    "question": "Si cualquier usuario puede acceder a objetos de datos sin autorización en una API, el sistema tiene:",
+    "options": [
+      "a) Autorización de objeto rota",
+      "b) Consumo de recursos sin restricción",
+      "c) Acceso no autorizado a flujos sensibles",
+      "d) Autenticación rota"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Este fallo se refiere a cuando no se valida que el usuario tenga derecho a acceder a un recurso específico u objeto. [cite: 156, 158]"
+  },
+  {
+    "id": 28,
+    "question": "La validación de URLs y el monitoreo de solicitudes del lado del servidor son soluciones ante:",
+    "options": [
+      "a) Autorización de nivel de propiedad de objeto roto",
+      "b) Falsificación de solicitudes del lado del servidor (SSRF)",
+      "c) Autorización de nivel de función rota",
+      "d) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Estas técnicas evitan que el servidor realice peticiones a recursos internos malintencionados (SSRF). [cite: 162, 166]"
+  },
+  {
+    "id": 29,
+    "question": "El daño significativo por el acceso sin restricciones a flujos de negocio confidenciales se refiere a:",
+    "options": [
+      "a) Gestión inadecuada del inventario",
+      "b) Autorización de nivel de propiedad de objeto roto",
+      "c) Configuración incorrecta de seguridad",
+      "d) Falsificación de solicitudes del lado del servidor",
+      "e) Acceso sin restricciones a flujos comerciales sensibles"
+    ],
+    "correctAnswer": 4,
+    "explanation": "Esta amenaza describe la falta de controles en procesos de negocio que exponen información crítica. [cite: 171, 178]"
+  },
+  {
+    "id": 30,
+    "question": "¿Qué herramienta de DevOps detecta vulnerabilidades en aplicaciones que ya están en producción?",
+    "options": [
+      "a) Ignorar la vulnerabilidad en producción",
+      "b) DAST (Dynamic Application Security Testing)",
+      "c) Pruebas solo en desarrollo",
+      "d) Parches en la próxima actualización"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Las herramientas DAST analizan la aplicación mientras está en ejecución, lo que permite detectar fallos en producción. [cite: 180, 183]"
+  },
+  {
+    "id": 31,
+    "question": "Un desarrollador no está seguro de si su código contiene errores de seguridad. ¿Qué herramienta debería utilizar para revisarlo?",
+    "options": [
+      "a) Desplegar el código sin hacer ninguna revisión",
+      "b) Hacer pruebas de seguridad sólo después del lanzamiento",
+      "c) Revisar el código manualmente sin ninguna herramienta",
+      "d) Herramientas de pruebas estáticas de seguridad (SAST)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Las herramientas SAST permiten analizar el código fuente en busca de vulnerabilidades sin necesidad de ejecutar la aplicación[cite: 190]."
+  },
+  {
+    "id": 32,
+    "question": "¿Qué son los 'secretos' en el contexto de la gestión de secretos?",
+    "options": [
+      "a) Contraseñas, claves de cifrado y otros elementos utilizados en la autenticación y autorización",
+      "b) Protocolos de seguridad de la red",
+      "c) Herramientas de desarrollo de software",
+      "d) Información sobre los clientes de la empresa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "En ciberseguridad, los secretos abarcan cualquier credencial o llave sensible que permita el acceso a sistemas[cite: 191, 192]."
+  },
+  {
+    "id": 33,
+    "question": "Al implementar un contenedor en producción, ¿cuál es la medida esencial de seguridad?",
+    "options": [
+      "a) Usar contenedores sin ningún control de acceso",
+      "b) Monitorear constantemente el contenedor en busca de actividades sospechosas",
+      "c) Desplegar los contenedores y esperar sin hacer un monitoreo",
+      "d) Desactivar las herramientas de monitoreo para reducir la sobrecarga"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El monitoreo activo es crucial para detectar comportamientos anómalos o intrusiones en entornos de contenedores[cite: 196, 198]."
+  },
+  {
+    "id": 34,
+    "question": "Un equipo de desarrollo necesita controlar los cambios en su infraestructura y evitar inconsistencias. ¿Qué beneficio de la infraestructura como Código (IaC) resuelve este desafio?",
+    "options": [
+      "a) Eliminar la necesidad de scripts automatizados",
+      "b) Desplegar recursos sin necesidad de control de acceso",
+      "c) Crear configuraciones auditables y controladas por versiones",
+      "d) Implementar herramientas de análisis dinámico"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IaC permite tratar la infraestructura como software, facilitando auditorías y el control de versiones de los cambios[cite: 201, 205]."
+  },
+  {
+    "id": 35,
+    "question": "Un equipo de desarrollo está teniendo dificultades para mantener la consistencia en los entornos de TI. ¿Qué solución se puede aplicar?",
+    "options": [
+      "a) Implementar herramientas para realizar cambios manuales",
+      "b) No almacenar ninguna configuración de sistema",
+      "c) Crear entornos manualmente para cada despliegue",
+      "d) Usar 'Todo como código' (EaC) para almacenar configuraciones en código"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El enfoque EaC garantiza que todos los entornos sean replicables y consistentes al estar definidos mediante código[cite: 207, 212]."
+  },
+  {
+    "id": 36,
+    "question": "Una empresa utiliza una plataforma de gestión de consentimiento. ¿Qué beneficio tiene usar esta plataforma?",
+    "options": [
+      "a) Elimina la necesidad de revisar la privacidad",
+      "b) Permite que los datos se compartan sin restricciones",
+      "c) Ayuda a las organizaciones a gestionar el consentimiento de forma segura y conforme a las regulaciones",
+      "d) Facilita la recopilación de datos personales sin necesidad de consentimientos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Estas plataformas aseguran que el manejo de datos personales cumpla con leyes de privacidad como el GDPR[cite: 213, 217]."
+  },
+  {
+    "id": 37,
+    "question": "Según el GDPR, ¿qué derecho permite a los usuarios solicitar la eliminación de sus datos personales?",
+    "options": [
+      "a) Derecho de oposición",
+      "b) Derecho de supresión",
+      "c) Derecho de acceso / portabilidad",
+      "d) Derecho de corrección"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El derecho de supresión (u 'olvido') obliga a eliminar los datos personales cuando ya no son necesarios o el usuario lo solicita[cite: 219, 221]."
+  },
+  {
+    "id": 38,
+    "question": "¿Qué proceso identifica y mitiga riesgos relacionados con el manejo de datos en el desarrollo de modelos de IA?",
+    "options": [
+      "a) Análisis de impacto de privacidad (PIA)",
+      "b) Almacenamiento masivo de datos",
+      "c) Monitoreo de métricas clave",
+      "d) Validación continua del modelo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El PIA es un proceso preventivo para evaluar cómo el tratamiento de datos afecta la privacidad de los individuos[cite: 224, 225]."
+  },
+  {
+    "id": 39,
+    "question": "Según OWASP, ¿cómo afecta la transparencia en IA la confianza de los usuarios?",
+    "options": [
+      "a) Reduce el sesgo",
+      "b) Permite mantener el almacenamiento seguro",
+      "c) Aumenta la confianza en la seguridad del sistema",
+      "d) Disminuye la cantidad de datos recolectados"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La transparencia permite que los usuarios comprendan cómo se toman las decisiones, fortaleciendo la confianza en el sistema[cite: 229, 232]."
+  },
+  {
+    "id": 40,
+    "question": "Un equipo integra medidas de seguridad desde la recopilación de datos hasta la implementación de un modelo de IA. ¿Qué enfoque siguen?",
+    "options": [
+      "a) Uso de herramientas de detección de anomalías",
+      "b) Entrenamiento adversarial",
+      "c) Integración de seguridad en el ciclo de vida del modelo",
+      "d) Pruebas de caja blanca"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Integrar la seguridad en cada fase asegura una protección robusta y continua de los activos de IA[cite: 234, 238]."
+  },
+  {
+    "id": 41,
+    "question": "Un modelo de IA falla al identificar spam debido a cambios sutiles en el formato que no permiten distinguir correos legítimos. ¿Cuál es la causa probable?",
+    "options": [
+      "a) Exposición a datos adversariales",
+      "b) Envenenamiento de datos",
+      "c) Baja robustez del modelo",
+      "d) Pruebas de vulnerabilidad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La baja robustez ocurre cuando cambios menores en los datos de entrada desestabilizan las predicciones del modelo[cite: 239, 243]."
+  },
+  {
+    "id": 42,
+    "question": "¿Qué representan los controles de seguridad?",
+    "options": [
+      "a) Sólo medidas para servidores locales",
+      "b) Parámetros para proteger activos",
+      "c) Políticas para manejo de datos",
+      "d) Estrategias para aumentar ventas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Los controles son medidas técnicas o administrativas diseñadas específicamente para salvaguardar activos de TI[cite: 245, 247]."
+  },
+  {
+    "id": 43,
+    "question": "¿Cómo se debe priorizar la implementación de controles de seguridad?",
+    "options": [
+      "a) Por la complejidad técnica",
+      "b) Por el impacto en la confianza del cliente",
+      "c) Por rangos cualitativos o según la gravedad (SRA)",
+      "d) Por costo de hardware"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La priorización debe basarse en el nivel de riesgo y la gravedad identificada en las evaluaciones (SRA)[cite: 250, 253]."
+  },
+  {
+    "id": 44,
+    "question": "¿Qué tipo de aplicaciones suelen dejar de funcionar en dispositivos rooteados o con jailbreak?",
+    "options": [
+      "a) Apps de pago y financieras",
+      "b) Herramientas de comunicación",
+      "c) Juegos",
+      "d) Redes sociales"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Por seguridad, las apps bancarias detectan si el sistema operativo ha sido alterado (root/jailbreak) para evitar el robo de datos[cite: 254, 255]."
+  },
+  {
+    "id": 45,
+    "question": "¿Qué dispositivo puede inspeccionar y bloquear paquetes perjudiciales para proteger aplicaciones web?",
+    "options": [
+      "a) Un analizador de red",
+      "b) Un router convencional",
+      "c) Un firewall de aplicaciones web (WAF)",
+      "d) Un servidor proxy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El WAF inspecciona el tráfico HTTP/S para bloquear ataques específicos como Inyección SQL o XSS[cite: 259, 262]."
+  },
+  {
+    "id": 46,
+    "question": "¿Cuáles serían las tareas de seguridad durante la fase de pruebas?",
+    "options": [
+      "a) Análisis de código dinámico sobre la aplicación",
+      "b) Documentación de la superficie de ataque",
+      "c) Realización de plan de incidentes",
+      "d) Aplicación de estándares de desarrollo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "En la fase de pruebas, el análisis dinámico verifica el comportamiento de la aplicación mientras está ejecutándose[cite: 264, 265]."
+  },
+  {
+    "id": 47,
+    "question": "Una aplicación solicita dos mecanismos de autenticación (conocimiento + posesión). ¿Qué se logra con esta medida?",
+    "options": [
+      "a) No repudio",
+      "b) Reducir la superficie de ataque",
+      "c) Privacidad",
+      "d) Autenticación (robusta/MFA)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El uso de múltiples factores garantiza que la identidad del usuario sea validada de forma más segura[cite: 271, 276]."
+  },
+  {
+    "id": 48,
+    "question": "¿Cuál es la metodología de modelado de amenazas en diseño que plantea el punto de vista del atacante mediante escenarios?",
+    "options": [
+      "a) COCOMO",
+      "b) Diagrama de caso de abuso / mal uso",
+      "c) Historias de usuario",
+      "d) Diagramas de caso de uso"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Los casos de abuso modelan interacciones malintencionadas para identificar requerimientos de seguridad preventivos[cite: 279, 283]."
+  },
+  {
+    "id": 49,
+    "question": "¿Qué metodología garantiza la integración de seguridad en todas las etapas del proceso de desarrollo?",
+    "options": ["a) DEVOPS", "b) COCOMO", "c) S-SDLC", "d) DREAD"],
+    "correctAnswer": 2,
+    "explanation": "El Ciclo de Vida de Desarrollo de Software Seguro (S-SDLC) incorpora actividades de seguridad desde el inicio[cite: 288, 291]."
+  },
+  {
+    "id": 50,
+    "question": "¿Qué tipo de ataque puede hacer que un dispositivo pierda el control y los datos sean encriptados?",
+    "options": [
+      "a) Troyano",
+      "b) Denegación del servicio (DoS)",
+      "c) Phishing",
+      "d) Ransomware"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El ransomware cifra la información y exige un rescate para devolver el acceso al usuario[cite: 295, 299]."
+  },
+  {
+    "id": 51,
+    "question": "¿Qué práctica de codificación asegura que las contraseñas se mantengan seguras?",
+    "options": [
+      "a) Utilizar contraseñas simples",
+      "b) Autenticación de múltiples factores",
+      "c) Codificación en texto plano",
+      "d) Cifrado/Hashing de contraseñas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Las contraseñas nunca deben guardarse en texto plano; se deben usar algoritmos de hashing fuertes para protegerlas[cite: 300, 304]."
+  },
+  {
+    "id": 52,
+    "question": "Al decidir qué controles implementar considerando el valor de los activos y el costo, se realiza una:",
+    "options": [
+      "a) Priorización de amenazas",
+      "b) Administración de riesgos",
+      "c) Hardening",
+      "d) Modelado de amenazas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La administración de riesgos busca el equilibrio entre la protección de activos y la inversión necesaria[cite: 305, 309]."
+  },
+  {
+    "id": 53,
+    "question": "¿C# de .Net puede ser considerado un lenguaje de qué tipo?",
+    "options": [
+      "a) Ensamblador",
+      "b) Lenguaje de bajo nivel",
+      "c) Lenguaje de alto nivel",
+      "d) Lenguaje de máquina"
+    ],
+    "correctAnswer": 2,
+    "explanation": "C# es un lenguaje de alto nivel que utiliza una máquina virtual y gestión automática de memoria[cite: 314]."
+  },
+  {
+    "id": 54,
+    "question": "¿Cómo prevenir fallas en monitoreo?",
+    "options": [
+      "a) No configurar alertas",
+      "b) Usar bases de datos sin integridad",
+      "c) Permitir modificaciones no controladas",
+      "d) Generando registros en un formato procesable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los logs deben ser procesables para que las herramientas de monitoreo puedan detectar incidentes automáticamente[cite: 319, 323]."
+  },
+  {
+    "id": 55,
+    "question": "¿Qué ataque puede aprovecharse de mensajes de error mal gestionados?",
+    "options": [
+      "a) Ataques de validación de entrada",
+      "b) Fallas de manejo de excepciones",
+      "c) Inyección SQL",
+      "d) Cross site scripting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Los mensajes de error detallados revelan información que ayuda a los atacantes a refinar sus ataques de validación[cite: 324, 326]."
+  },
+  {
+    "id": 56,
+    "question": "Hacer un inventario de componentes y versiones buscando vulnerabilidades ayuda a prevenir la amenaza de 'Componentes obsoletos'.",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 1,
+    "explanation": "Identificar qué se está usando permite aplicar parches a tiempo y evitar brechas de seguridad[cite: 330, 333]."
+  },
+  {
+    "id": 57,
+    "question": "Eliminar todos los servicios y procesos innecesarios ayuda a prevenir:",
+    "options": [
+      "a) Diseño inseguro",
+      "b) Inyección",
+      "c) SSRF",
+      "d) Errores criptográficos",
+      "e) Fallos de integridad",
+      "f) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Reducir la superficie de ataque eliminando servicios extra es parte del endurecimiento (hardening) de la configuración[cite: 334, 341]."
+  },
+  {
+    "id": 58,
+    "question": "En las pruebas, validar que los mensajes de error no revelen detalles innecesarios previene la configuración incorrecta.",
+    "options": ["a) Verdadero", "b) Falso"],
+    "correctAnswer": 0,
+    "explanation": "Verdadero. Ocultar detalles técnicos de los errores previene la divulgación de información sensible a atacantes[cite: 342, 343]."
+  },
+  {
+    "id": 59,
+    "question": "Una aplicación móvil expone información personal debido a controles de privacidad débiles. ¿Qué vulnerabilidad se explota?",
+    "options": [
+      "a) Criptografía insuficiente",
+      "b) Autenticación insegura",
+      "c) Comunicación insegura",
+      "d) Controles de privacidad inadecuados"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La falta de restricciones sobre quién puede ver o usar datos personales es un fallo de privacidad[cite: 345, 350]."
+  },
+  {
+    "id": 60,
+    "question": "¿Por qué es esencial que las aplicaciones se ejecuten en versiones actualizadas de la plataforma?",
+    "options": [
+      "a) Para reducir consumo de batería",
+      "b) Para mejorar la experiencia del usuario",
+      "c) Para aprovechar nuevas características de diseño",
+      "d) Para tener las protecciones más recientes y evitar vulnerabilidades conocidas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Las actualizaciones incluyen parches de seguridad críticos que protegen contra exploits conocidos[cite: 351, 355]."
+  },
+  {
+    "id": 61,
+    "question": "¿Cuál es la mejor solución para que una app funcione con una gran cantidad de usuarios sin afectar el rendimiento del dispositivo? [cite: 356, 357]",
+    "options": [
+      "a) Usar procesamiento en la nube",
+      "b) Limitar las funcionalidades de la app",
+      "c) Aumentar la capacidad del dispositivo",
+      "d) Optimizar el código en el dispositivo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mover el procesamiento intensivo a la nube permite manejar grandes volúmenes de datos y usuarios sin agotar los recursos locales del dispositivo móvil[cite: 358]."
+  },
+  {
+    "id": 62,
+    "question": "¿Cuál es el manual completo que cubre procesos, técnicas y casos de prueba para verificar los requisitos del MASVS de OWASP? [cite: 362]",
+    "options": [
+      "a) MASVS",
+      "b) PCI DSS",
+      "c) OWASP Top 10",
+      "d) MASTG",
+      "e) MITRE SHIELD",
+      "f) OWASP Mobile Top 10"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El MASTG (Mobile Application Security Testing Guide) es la guía técnica complementaria al estándar MASVS para realizar auditorías de seguridad móvil[cite: 366]."
+  },
+  {
+    "id": 63,
+    "question": "¿Qué acción ayuda a prevenir configuraciones erróneas de seguridad? [cite: 369]",
+    "options": [
+      "a) Usar servicios de autenticación de terceros",
+      "b) Hacer cambios frecuentes sin validación",
+      "c) Utilizar contraseñas por defecto",
+      "d) Actualizar y aplicar parches regularmente"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mantener el software actualizado con los últimos parches de seguridad es fundamental para corregir configuraciones defectuosas o vulnerabilidades conocidas[cite: 373]."
+  },
+  {
+    "id": 64,
+    "question": "¿Cómo se puede reducir la superficie de ataque de una API? [cite: 374]",
+    "options": [
+      "a) Limitar el número de solicitantes a la API",
+      "b) Exponer todas las funciones de la API",
+      "c) Hacer uso de una sola clave de API para todo el sistema",
+      "d) Permitiendo todos los puntos de acceso sin restricciones"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Restringir quién puede llamar a la API ayuda a minimizar los puntos de entrada que un atacante podría intentar explotar[cite: 375]."
+  },
+  {
+    "id": 65,
+    "question": "Un servicio API permite acceder a objetos que deberían estar restringidos. ¿Qué tipo de problema está ocurriendo? [cite: 379]",
+    "options": [
+      "a) Autenticación rota",
+      "b) Autorización de objeto rota",
+      "c) Consumo de recursos sin restricción",
+      "d) Función de autorización rota"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La autorización a nivel de objeto rota (BOLA) ocurre cuando el sistema no valida si el usuario tiene permiso para acceder a un recurso específico[cite: 382]."
+  },
+  {
+    "id": 66,
+    "question": "Un servidor de API no protege flujos comerciales confidenciales adecuadamente. ¿Qué vulnerabilidad está siendo explotada? [cite: 385, 386]",
+    "options": [
+      "a) Autenticación rota",
+      "b) Autorización de objeto rota",
+      "c) Consumo de recursos sin restricción",
+      "d) Función de autorización rota"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Si los flujos comerciales sensibles no tienen las restricciones adecuadas, se considera una falla en la función de autorización[cite: 390]."
+  },
+  {
+    "id": 67,
+    "question": "Deshabilitar características innecesarias y manejar errores para no exponer información sensible son soluciones ante: [cite: 391, 392]",
+    "options": [
+      "a) Autorización de nivel de función rota",
+      "b) Autorización de nivel de propiedad de objeto roto",
+      "c) Acceso sin restricciones a flujos comerciales sensibles",
+      "d) Falsificación de solicitudes del lado del servidor (SSRF)",
+      "e) Gestión inadecuada del inventario",
+      "f) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Estas medidas son parte del endurecimiento (hardening) necesario para evitar configuraciones de seguridad incorrectas[cite: 399]."
+  },
+  {
+    "id": 68,
+    "question": "¿Qué proceso DevOps debería adoptar un desarrollador para mejorar la velocidad de integración del código? [cite: 400]",
+    "options": [
+      "a) Integración continua (CI)",
+      "b) Desplegar solo una vez al final del proyecto",
+      "c) Depender de las pruebas manuales",
+      "d) Ignorar la automatización en las pruebas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La Integración Continua (CI) permite integrar cambios de código de forma frecuente y automatizada, detectando errores rápidamente[cite: 401]."
+  },
+  {
+    "id": 69,
+    "question": "Al realizar un cambio en un contenedor, ¿qué debe verificarse primero? [cite: 405]",
+    "options": [
+      "a) Si el contenedor tiene configuraciones personalizadas",
+      "b) Si las credenciales de API están incluídas en el código",
+      "c) Si la imagen contiene vulnerabilidades conocidas",
+      "d) Si la imagen base es confiable y actualizada"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Asegurar que la imagen base provenga de una fuente confiable y esté al día es el primer paso para la seguridad de contenedores[cite: 409]."
+  },
+  {
+    "id": 70,
+    "question": "¿Qué debe protegerse estrictamente en la consola de gestión de la nube? [cite: 410]",
+    "options": [
+      "a) Los scripts de automatización",
+      "b) El acceso con privilegios para evitar ataques",
+      "c) El tráfico de red",
+      "d) Los datos de usuario"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dado que la consola controla toda la infraestructura, el acceso con privilegios elevados debe ser la prioridad de seguridad[cite: 412]."
+  },
+  {
+    "id": 71,
+    "question": "¿Qué herramientas se utilizan en la fase de construcción de un pipeline para detectar fallas antes de la implementación? [cite: 415]",
+    "options": [
+      "a) Plataformas de análisis de vulnerabilidades",
+      "b) Consolas de administración SaaS",
+      "c) Herramientas de prueba dinámica (DAST)",
+      "d) Herramientas de prueba estática (SAST)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Las herramientas SAST analizan el código fuente sin ejecutarlo, permitiendo hallar errores en etapas tempranas como la construcción[cite: 419]."
+  },
+  {
+    "id": 72,
+    "question": "¿Qué derecho ejerce un cliente al solicitar una copia de sus datos en un formato interpretable por otras plataformas? [cite: 420, 421]",
+    "options": [
+      "a) Derecho de oposición",
+      "b) Derecho de supresión",
+      "c) Derecho de acceso / portabilidad",
+      "d) Derecho de corrección"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La portabilidad de datos permite al usuario llevar su información de un proveedor a otro de forma sencilla[cite: 424]."
+  },
+  {
+    "id": 73,
+    "question": "¿Qué práctica asegura que cada paso en el proceso de toma de decisiones pueda ser revisado y comprendido? [cite: 426, 427]",
+    "options": [
+      "a) Supervisión constante",
+      "b) Cifrado de datos",
+      "c) Trazabilidad",
+      "d) Auditorías de código"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La trazabilidad permite seguir el rastro de las acciones y decisiones tomadas dentro de un sistema[cite: 430]."
+  },
+  {
+    "id": 74,
+    "question": "¿Qué busca el principio de minimización de datos según OWASP? [cite: 432]",
+    "options": [
+      "a) Evitar el almacenamiento en la nube",
+      "b) Mantener todos los datos posibles",
+      "c) Mejorar la precisión de los modelos",
+      "d) Reducir los datos recolectados a lo necesario"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Consiste en recolectar únicamente la información estrictamente necesaria para la finalidad del servicio[cite: 436]."
+  },
+  {
+    "id": 75,
+    "question": "Usar datos anonimizados para proteger la privacidad en lugar de datos reales es una técnica de: [cite: 437, 438]",
+    "options": [
+      "a) Gestión de consentimiento",
+      "b) Derecho de corrección",
+      "c) Entrenamiento adversarial",
+      "d) Uso de datos sintéticos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El uso de datos sintéticos o anonimizados ayuda a cumplir con regulaciones de privacidad al no exponer información real[cite: 442]."
+  },
+  {
+    "id": 76,
+    "question": "Un atacante modifica sutilmente imágenes para que un sistema de reconocimiento facial no reconozca a usuarios autorizados. ¿Qué ataque es? [cite: 443, 444]",
+    "options": [
+      "a) Ataque adversarial",
+      "b) Ataque de inyección SQL",
+      "c) Robo de datos",
+      "d) Envenenamiento de datos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Los ataques adversariales manipulan las entradas de un modelo de IA para engañar su lógica de clasificación[cite: 446]."
+  },
+  {
+    "id": 77,
+    "question": "¿Qué enfoque debe utilizarse para configurar un ambiente seguro? [cite: 450]",
+    "options": [
+      "a) Eliminar servicios innecesarios",
+      "b) Otorgar derechos explícitos a todos los usuarios",
+      "c) Dar acceso administrativo por defecto",
+      "d) Mantener cuentas predeterminadas activas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La reducción de la superficie de ataque mediante la eliminación de servicios no utilizados es una práctica base de hardening[cite: 451]."
+  },
+  {
+    "id": 78,
+    "question": "¿Cuáles son las características fundamentales de los ciclos de vida de desarrollo seguros (S-SDLC)? [cite: 455]",
+    "options": [
+      "a) Simplificación de todas las fases del proyecto",
+      "b) Confidencialidad, integridad y disponibilidad",
+      "c) Eliminar todas las vulnerabilidades",
+      "d) Alto nivel de complejidad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El S-SDLC busca garantizar los tres pilares de la seguridad de la información: confidencialidad, integridad y disponibilidad[cite: 457]."
+  },
+  {
+    "id": 79,
+    "question": "¿Qué criterio busca prevenir modificaciones no autorizadas en los requisitos de un sistema para asegurar su confiabilidad? [cite: 460]",
+    "options": [
+      "a) Requerimientos de manejo de configuraciones",
+      "b) Requerimientos de confidencialidad",
+      "c) Requerimientos de manejo de errores",
+      "d) Requerimientos de disponibilidad",
+      "e) Requerimientos de autenticación",
+      "f) Requerimientos de integridad"
+    ],
+    "correctAnswer": 5,
+    "explanation": "La integridad asegura que la información y los procesos no sean alterados de manera no autorizada[cite: 467]."
+  },
+  {
+    "id": 80,
+    "question": "¿Qué requisito de seguridad protege contra la divulgación no autorizada de información sensible? [cite: 468]",
+    "options": [
+      "a) Integridad",
+      "b) Transparencia",
+      "c) Confidencialidad",
+      "d) Disponibilidad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La confidencialidad garantiza que solo las personas autorizadas tengan acceso a la información sensible[cite: 471]."
+  },
+  {
+    "id": 81,
+    "question": "¿Qué tipo de ataque usa una aplicación que parece legítima para tomar control de un dispositivo? [cite: 473]",
+    "options": [
+      "a) Inyección SQL",
+      "b) Troyano",
+      "c) Denegación de servicio",
+      "d) Phishing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Un troyano se disfraza de software inofensivo para engañar al usuario y ejecutar acciones maliciosas[cite: 475]."
+  },
+  {
+    "id": 82,
+    "question": "¿Qué tipo de malware recopila información sensible del usuario sin su consentimiento? [cite: 478]",
+    "options": [
+      "a) Spyware",
+      "b) Troyano",
+      "c) Inyección SQL",
+      "d) Ransomware"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El spyware está diseñado para espiar y recolectar datos como contraseñas o números de tarjetas[cite: 479]."
+  },
+  {
+    "id": 83,
+    "question": "¿Qué solución de escalabilidad horizontal permite proveer contenido con mejor desempeño y respuesta en tiempo real? [cite: 483, 484]",
+    "options": [
+      "a) Agregar una configuración Maestro-Esclavo",
+      "b) Agregar más capacidad a un solo nodo",
+      "c) Usar instancias que almacenan en caché los recursos",
+      "d) Crear máquinas de soporte desde backup",
+      "e) Usar varias instancias exactamente iguales",
+      "f) Usar una CDN para proveer el contenido"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Las redes de distribución de contenido (CDN) acercan los datos al usuario, mejorando drásticamente el tiempo de respuesta[cite: 490]."
+  },
+  {
+    "id": 84,
+    "question": "¿Qué metodología cuantitativa toma el valor de la pérdida de un activo de manera anualizada? [cite: 491, 492, 493]",
+    "options": [
+      "a) STRIDE",
+      "b) CIAAAA",
+      "c) Modelado de amenazas",
+      "d) SLE",
+      "e) ARO",
+      "f) DREAD"
+    ],
+    "correctAnswer": 4,
+    "explanation": "El ARO (Annual Rate of Occurrence) es la frecuencia anualizada con la que se espera que ocurra una amenaza[cite: 498]."
+  },
+  {
+    "id": 85,
+    "question": "¿Qué tipo de requerimiento establece que una entidad es quien dice ser (por conocimiento, posesión o característica)? [cite: 500, 501, 502]",
+    "options": [
+      "a) Requerimientos de autenticación",
+      "b) Requerimientos de manejo de errores",
+      "c) Requerimientos de manejo de configuraciones",
+      "d) Requerimientos de autorización",
+      "e) Requerimientos de confidencialidad",
+      "f) Requerimientos de integridad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La autenticación es el proceso de verificar la identidad declarada por un usuario o sistema[cite: 503]."
+  },
+  {
+    "id": 86,
+    "question": "¿En qué lenguajes el código fuente no se compila en instrucciones específicas del procesador? [cite: 509]",
+    "options": [
+      "a) Lenguaje ensamblador",
+      "b) Lenguajes de bajo nivel",
+      "c) Lenguajes compilados",
+      "d) Lenguajes interpretados",
+      "e) Lenguajes de alto nivel",
+      "f) Lenguaje máquina"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los lenguajes interpretados son ejecutados por un programa mediador (intérprete) línea por línea[cite: 513]."
+  },
+  {
+    "id": 87,
+    "question": "¿Qué tipo de análisis busca vulnerabilidades directamente en el código fuente? [cite: 516]",
+    "options": [
+      "a) Análisis de diccionario",
+      "b) Escaneo dinámico",
+      "c) Escaneo estático",
+      "d) Revisión de pares"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El escaneo estático permite revisar el código sin necesidad de ejecutar la aplicación[cite: 519]."
+  },
+  {
+    "id": 88,
+    "question": "¿Qué aspecto permite que las aplicaciones web sean accesibles desde cualquier lugar? [cite: 521]",
+    "options": [
+      "a) Requieren instalación local",
+      "b) Utilizan dispositivos de entrada avanzados",
+      "c) Su diseño incluye acceso remoto",
+      "d) Son exclusivos para usuarios avanzados"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La naturaleza de las aplicaciones web es permitir el acceso a través de la red mediante un navegador[cite: 524]."
+  },
+  {
+    "id": 89,
+    "question": "¿Usar herramientas preconfiguradas con valores predeterminados previene la materialización de componentes vulnerables y obsoletos? [cite: 526]",
+    "options": ["a) Verdadero", "b) Falso"],
+    "correctAnswer": 1,
+    "explanation": "Falso. Los valores predeterminados suelen ser inseguros; es necesario realizar una configuración personalizada y mantener los componentes actualizados[cite: 529]."
+  },
+  {
+    "id": 90,
+    "question": "¿A qué tipo de análisis se refiere la inspección manual exhaustiva realizada por un individuo distinto al desarrollador original? [cite: 530, 531]",
+    "options": [
+      "a) Pruebas de penetración",
+      "b) Pruebas de rendimiento",
+      "c) Fuzzing",
+      "d) Revisión de código",
+      "e) Pruebas lógicas",
+      "f) Pruebas de regresión"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La revisión de código (code review) busca detectar errores de lógica o seguridad mediante la inspección humana[cite: 535]."
+  },
+  {
+    "id": 91,
+    "question": "¿Cómo se denomina el error que se produce al no gestionar correctamente los cambios, reintroduciendo fallos previamente corregidos?",
+    "options": [
+      "a) Exploit",
+      "b) Errores de dia cero",
+      "c) Errores casuales",
+      "d) Errores regenerativos",
+      "e) Errores de inconsistencia",
+      "f) Duplicación de errores"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los errores regenerativos ocurren cuando una mala gestión de versiones o cambios hace que vulnerabilidades ya parchadas vuelvan a aparecer en el código."
+  },
+  {
+    "id": 92,
+    "question": "Una tienda requiere que los usuarios escaneen códigos de barras con la cámara del teléfono con el mejor rendimiento. ¿Qué desarrollo es más adecuado?",
+    "options": [
+      "a) Híbrido",
+      "b) Aplicación web simple",
+      "c) Basado en la nube",
+      "d) Nativo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El desarrollo nativo ofrece el acceso más directo y eficiente al hardware del dispositivo, como la cámara, asegurando un rendimiento óptimo."
+  },
+  {
+    "id": 93,
+    "question": "Un atacante inyecta datos no validados a través de un formulario en una app móvil. ¿Cuál es la vulnerabilidad explotada?",
+    "options": [
+      "a) Criptografía insuficiente",
+      "b) Validación de entrada / salida insuficiente",
+      "c) Almacenamiento inseguro de datos",
+      "d) Seguridad inadecuada de la cadena de suministro"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La falta de filtros o controles sobre los datos que el usuario ingresa en los formularios se clasifica como validación insuficiente."
+  },
+  {
+    "id": 94,
+    "question": "Un atacante utiliza un algoritmo de cifrado obsoleto para acceder a información confidencial. ¿Qué vulnerabilidad está presente?",
+    "options": [
+      "a) Configuración incorrecta de seguridad",
+      "b) Comunicación insegura",
+      "c) Criptografía insuficiente",
+      "d) Autenticación insegura"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El uso de algoritmos viejos o rotos (como MD5 o SHA-1 para ciertos usos) es un ejemplo claro de criptografía insuficiente."
+  },
+  {
+    "id": 95,
+    "question": "¿Qué es un ataque de inyección en el contexto de APIs?",
+    "options": [
+      "a) Un ataque que inserta comandos maliciosos a través de entradas de la API",
+      "b) Un ataque que deshabilita un servidor",
+      "c) Un ataque que busca robar claves API",
+      "d) Un ataque que realiza solicitudes a un servidor interno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La inyección ocurre cuando se envían datos maliciosos a un intérprete a través de la API para ejecutar comandos no autorizados."
+  },
+  {
+    "id": 96,
+    "question": "¿Qué protocolo es recomendado para cifrar los datos transmitidos entre una API y sus consumidores?",
+    "options": ["a) TLS/SSL", "b) FTP", "c) HTTP", "d) SSH"],
+    "correctAnswer": 0,
+    "explanation": "TLS (Transport Layer Security) es el estándar para garantizar que la comunicación entre el cliente y la API sea privada e íntegra."
+  },
+  {
+    "id": 97,
+    "question": "¿Qué tipo de vulnerabilidad es la 'autenticación rota'?",
+    "options": [
+      "a) Un ataque físico a la infraestructura",
+      "b) Un error en la codificación de las claves de seguridad",
+      "c) Un defecto que permite el acceso sin autenticar o fallo en gestión de sesiones",
+      "d) Un fallo en el hardware del servidor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Se refiere a fallos en la implementación de la autenticación y gestión de sesiones que permiten a los atacantes comprometer contraseñas o tokens."
+  },
+  {
+    "id": 98,
+    "question": "¿A qué categoría se refiere el ataque donde se saturan las APIs enviando múltiples solicitudes hasta degradar el servicio?",
+    "options": [
+      "a) Acceso sin restricciones a flujos comerciales sensibles",
+      "b) Configuración incorrecta de seguridad",
+      "c) Autorización de nivel de propiedad de objeto roto",
+      "d) Falsificación de solicitudes del lado del servidor",
+      "e) Gestión inadecuada del inventario",
+      "f) Consumo de recursos sin restricciones"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Sin límites de cuotas o rate limiting, un atacante puede agotar recursos como CPU, memoria o ancho de banda (DoS/DDoS)."
+  },
+  {
+    "id": 99,
+    "question": "Un equipo detecta acceso no autorizado a la consola de gestión en la nube. ¿Qué debe hacer inmediatamente?",
+    "options": [
+      "a) Controlar y monitorear estrictamente el acceso a la consola",
+      "b) Ignorar el acceso hasta que haya un informe detallado",
+      "c) Cambiar todas las contraseñas sin mayor acción",
+      "d) Permitir el acceso a otros usuarios para investigar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ante un compromiso de la consola, es vital restringir los accesos y activar un monitoreo detallado para contener la amenaza."
+  },
+  {
+    "id": 100,
+    "question": "¿Cuál es el propósito principal de las herramientas utilizadas en DevOps para gestionar riesgos?",
+    "options": [
+      "a) Detectar y marcar los riesgos y vulnerabilidades para su investigación",
+      "b) Asegurar la infraestructura en la nube",
+      "c) Mejorar la eficiencia del proceso de desarrollo",
+      "d) Automatizar el proceso de entrega continua"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Estas herramientas buscan automatizar la identificación de fallos para que el equipo pueda priorizarlos y corregirlos."
+  },
+  {
+    "id": 101,
+    "question": "¿Cuál es un ejemplo de 'expansión de secretos' en un entorno de desarrollo?",
+    "options": [
+      "a) El almacenamiento de secretos en ubicaciones no seguras como laptops o servidores de compilación",
+      "b) La automatización de la entrega continua",
+      "c) El uso de contraseñas encriptadas en código abierto",
+      "d) La eliminación de claves SSH de los repositorios"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La expansión de secretos (secret sprawl) ocurre cuando las credenciales se distribuyen sin control en lugares vulnerables."
+  },
+  {
+    "id": 102,
+    "question": "Al usar Kubernetes en la nube, ¿qué es esencial para la seguridad?",
+    "options": [
+      "a) No usar ninguna política de seguridad",
+      "b) Utilizar una única cuenta para todas las operaciones",
+      "c) Dejar el acceso sin restricciones",
+      "d) Aplicar control de acceso basado en roles (RBAC)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RBAC permite otorgar permisos granulares, asegurando que cada usuario o servicio tenga solo los privilegios necesarios en el clúster."
+  },
+  {
+    "id": 103,
+    "question": "¿Qué proceso deben adoptar para detectar errores más temprano en el ciclo de desarrollo?",
+    "options": [
+      "a) Esperar hasta el final del ciclo",
+      "b) Hacer pruebas solo en producción",
+      "c) Realizar sólo pruebas de integración",
+      "d) Implementar pruebas automáticas durante el desarrollo (Continuous Testing)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El Continuous Testing integra las pruebas en cada cambio de código, permitiendo el 'shift left' de la seguridad."
+  },
+  {
+    "id": 104,
+    "question": "¿Qué derecho permite a los usuarios rechazar el uso de sus datos para fines específicos como el entrenamiento de IA?",
+    "options": [
+      "a) Derecho de eliminación",
+      "b) Derecho de oposición",
+      "c) Derecho de acceso / portabilidad",
+      "d) Derecho de corrección"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El derecho de oposición faculta al usuario para detener el tratamiento de sus datos para ciertos fines."
+  },
+  {
+    "id": 105,
+    "question": "Para usar datos personales en un modelo de IA bajo el GDPR, la empresa debe:",
+    "options": [
+      "a) Informar a los usuarios después de usar sus datos",
+      "b) Recoger los datos sin consentimiento para fines internos",
+      "c) Utilizar los datos sin consentimiento explícito",
+      "d) Obtener el consentimiento explícito antes de procesar los datos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El consentimiento debe ser libre, específico, informado e inequívoco antes de cualquier procesamiento."
+  },
+  {
+    "id": 106,
+    "question": "¿Qué práctica se debe implementar para rastrear métricas como precisión y tasa de error de IA en tiempo real?",
+    "options": [
+      "a) Realizar pruebas adversariales periódicas",
+      "b) Entrenar el modelo con más datos",
+      "c) Aplicar pruebas de caja negra",
+      "d) Desarrollar un dashboard de supervisión"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Un dashboard permite visualizar el desempeño del modelo y detectar degradaciones o sesgos de forma inmediata."
+  },
+  {
+    "id": 107,
+    "question": "Entrenar un modelo con ejemplos que contienen pequeñas manipulaciones diseñadas para engañarlo es:",
+    "options": [
+      "a) Análisis de vulnerabilidades",
+      "b) Entrenamiento adversarial",
+      "c) Evaluación de riesgos",
+      "d) Redundancia de modelos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Esta técnica hace que el modelo sea más robusto al aprender a reconocer y resistir entradas maliciosas."
+  },
+  {
+    "id": 108,
+    "question": "Si un modelo falla porque los datos de entrenamiento fueron manipulados para alterar resultados, sufrió de:",
+    "options": [
+      "a) Envenenamiento de datos",
+      "b) Exposición a datos sensibles",
+      "c) Ataque adversarial",
+      "d) Ataque DDoS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El envenenamiento (poisoning) compromete la integridad del modelo durante su fase de aprendizaje."
+  },
+  {
+    "id": 109,
+    "question": "¿Qué propone CLASP para gestionar el desarrollo seguro de software?",
+    "options": [
+      "a) Centrarse en etapas finales del desarrollo",
+      "b) Usar métricas para medir rendimiento",
+      "c) Implementar roles y actividades específicas",
+      "d) Externalizar la seguridad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CLASP (Comprehensive, Lightweight Application Security Process) define un conjunto de actividades y roles para integrar seguridad."
+  },
+  {
+    "id": 110,
+    "question": "¿Qué elemento caracteriza los controles de seguridad en la nube?",
+    "options": [
+      "a) Control de acceso exclusivo mediante cerraduras",
+      "b) Control local de contraseñas",
+      "c) Exclusión de regulaciones locales",
+      "d) Medidas colaborativas con proveedores de la nube"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En la nube impera el modelo de responsabilidad compartida, donde cliente y proveedor colaboran en la seguridad."
+  },
+  {
+    "id": 111,
+    "question": "¿Cuál es la estrategia de manejo de riesgos donde se decide no hacer nada adicional?",
+    "options": [
+      "a) Mitigar el riesgo",
+      "b) Evitar el riesgo",
+      "c) Ignorar el riesgo",
+      "d) Aceptar el riesgo",
+      "e) Transferir el riesgo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Aceptar el riesgo implica reconocer su existencia y decidir que el costo de mitigarlo es mayor que el impacto potencial."
+  },
+  {
+    "id": 112,
+    "question": "¿Qué acción incluye la actividad de auditoría de configuraciones?",
+    "options": [
+      "a) Registrar solicitudes de cambio",
+      "b) Crear estándares de documentación",
+      "c) Validar versiones, consistencia y calidad",
+      "d) Identificar componentes del sistema"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La auditoría verifica que lo que está instalado coincida con lo documentado y cumpla los estándares de calidad."
+  },
+  {
+    "id": 113,
+    "question": "Un usuario tiene permisos mínimos pero puede asumir niveles elevados temporalmente. ¿Qué característica es?",
+    "options": [
+      "a) Atomicidad",
+      "b) JEA (Just Enough Administration)",
+      "c) No repudio",
+      "d) Integridad",
+      "e) ST",
+      "f) Disponibilidad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "JEA asegura que los usuarios tengan solo los privilegios necesarios para una tarea específica por un tiempo limitado."
+  },
+  {
+    "id": 114,
+    "question": "¿Qué práctica define la apariencia del código para que sea entendible por otros desarrolladores?",
+    "options": [
+      "a) Usar un estilo de codificación coherente",
+      "b) Revisar el código después de programar",
+      "c) Hacer que el código sea rastreable",
+      "d) Mantener el código simple y pequeño"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Un estilo coherente (naming conventions, sangría) facilita la mantenibilidad y la revisión de seguridad por terceros."
+  },
+  {
+    "id": 115,
+    "question": "¿Qué tipo de autenticación se recomienda para mejorar la seguridad?",
+    "options": [
+      "a) Autenticación única",
+      "b) Sólo contraseña",
+      "c) Autenticación multifactor (MFA)",
+      "d) Autenticación por IP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "MFA añade capas de seguridad (algo que sé, algo que tengo, algo que soy) dificultando el acceso no autorizado."
+  },
+  {
+    "id": 116,
+    "question": "¿Qué protocolo debe usarse para transmitir información confidencial a través de la red?",
+    "options": ["a) Telnet", "b) FTP", "c) HTTPS", "d) HTTP"],
+    "correctAnswer": 2,
+    "explanation": "HTTPS cifra el tráfico entre el cliente y el servidor, protegiendo los datos de intercepciones."
+  },
+  {
+    "id": 117,
+    "question": "¿Qué principio de seguridad otorga solo los permisos necesarios para desempeñar un puesto?",
+    "options": [
+      "a) Defensa a profundidad",
+      "b) Economía de mecanismos",
+      "c) Menor privilegio",
+      "d) Diseño abierto",
+      "e) Mecanismo menos común",
+      "f) Separación de responsabilidades"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El principio de menor privilegio limita el radio de explosión en caso de que una cuenta sea comprometida."
+  },
+  {
+    "id": 118,
+    "question": "¿Qué enfoque debe tener la seguridad de la información?",
+    "options": [
+      "a) Una serie de acciones puntuales",
+      "b) Depender sólo de herramientas automáticas",
+      "c) Una mejora continua",
+      "d) Un estado finito"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La seguridad no es un producto, sino un proceso cíclico de evaluación y mejora constante."
+  },
+  {
+    "id": 119,
+    "question": "¿Qué debe hacerse con las claves de cifrado?",
+    "options": [
+      "a) Compartirlas con todos los usuarios",
+      "b) No aplicar las mejores prácticas",
+      "c) Manejarlas de acuerdo con las directrices de mejores prácticas",
+      "d) Usarlas indefinidamente"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La gestión de claves (rotación, almacenamiento seguro) es tan crítica como el algoritmo de cifrado mismo."
+  },
+  {
+    "id": 120,
+    "question": "¿Qué metodología cuantitativa toma el valor de la pérdida de un activo en un solo evento (ej. robo de equipo)?",
+    "options": [
+      "a) CIAAAA",
+      "b) DREAD",
+      "c) STRIDE",
+      "d) ARO",
+      "e) SLE (Single Loss Expectancy)",
+      "f) Modelado de amenazas"
+    ],
+    "correctAnswer": 4,
+    "explanation": "SLE calcula el impacto financiero de una única ocurrencia de un riesgo sobre un activo específico."
+  },
+
+  {
+    "id": 121,
+    "question": "¿Qué técnica derivada de un ataque de fuerza bruta utiliza listas predefinidas para adivinar credenciales?",
+    "options": [
+      "a) Ataque de secuencias",
+      "b) Cross site scripting",
+      "c) Ataque de diccionario",
+      "d) Ataque de búsqueda"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El ataque de diccionario es una variante de fuerza bruta que emplea listas de palabras o contraseñas probables para comprometer el acceso[cite: 717, 720]."
+  },
+  {
+    "id": 122,
+    "question": "¿Cuál es el enfoque para asegurar entradas de usuarios antes de procesarlas?",
+    "options": [
+      "a) Validación del lado del cliente",
+      "b) Validación del lado del servidor",
+      "c) Administración de sesiones",
+      "d) Smart fuzzing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La validación del lado del servidor es el control crítico que garantiza que los datos sean seguros antes de su procesamiento final[cite: 722, 724]."
+  },
+  {
+    "id": 123,
+    "question": "La gestión automática de memoria en lenguajes nuevos puede prevenir ataques de denegación del servicio por sobrecarga de memoria.",
+    "options": ["a) Verdadero", "b) Falso"],
+    "correctAnswer": 0,
+    "explanation": "La gestión automática evita que objetos inalcanzables saturen la memoria, mitigando riesgos de DoS[cite: 727, 730, 731]."
+  },
+  {
+    "id": 124,
+    "question": "Introducir metodologías de desarrollo seguro y modelado de amenazas logra impedir que se materialice la amenaza de 'Diseño inseguro'.",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 1,
+    "explanation": "El modelado de amenazas es una actividad fundamental para identificar y mitigar fallos de diseño antes de la construcción[cite: 733, 736]."
+  },
+  {
+    "id": 125,
+    "question": "Omitir el uso de herramientas de escalamiento basadas en métricas de desempeño puede considerarse una amenaza de errores de registro y supervisión.",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 1,
+    "explanation": "No monitorear métricas clave impide detectar anomalías de seguridad y desempeño en tiempo real[cite: 737, 740]."
+  },
+  {
+    "id": 126,
+    "question": "¿Qué tipo de aplicación sería la más eficiente para mostrar solo información estática sin interacciones complejas?",
+    "options": [
+      "a) Desarrollo en la nube",
+      "b) Aplicación web",
+      "c) Desarrollo híbrido",
+      "d) Desarrollo nativo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Para contenido estático y simple, una aplicación web es la opción más rápida y económica de desplegar[cite: 741, 744]."
+  },
+  {
+    "id": 127,
+    "question": "Un usuario obtiene acceso a funcionalidades móviles sin permisos adecuados. ¿Qué vulnerabilidad presenta?",
+    "options": [
+      "a) Protección binaria insuficiente",
+      "b) Autenticación / autorización insegura",
+      "c) Almacenamiento inseguro de datos",
+      "d) Criptografía insuficiente"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cuando el sistema permite ejecutar acciones restringidas sin validar derechos, existe un fallo de autorización[cite: 747, 750]."
+  },
+  {
+    "id": 128,
+    "question": "¿Qué opción es más eficiente para interactuar con una base de datos remota sin sobrecargar el dispositivo móvil?",
+    "options": [
+      "a) Guardar todos los datos en el dispositivo",
+      "b) Sincronización con la nube",
+      "c) No almacenar ningún dato",
+      "d) Usar almacenamiento en caché local"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La sincronización con la nube permite delegar el almacenamiento y procesamiento pesado fuera del dispositivo móvil[cite: 753, 756]."
+  },
+  {
+    "id": 129,
+    "question": "Un atacante accede a una aplicación móvil mediante un ataque de fuerza bruta. ¿Qué vulnerabilidad se explota?",
+    "options": [
+      "a) Configuración incorrecta de seguridad",
+      "b) Protección binaria insuficiente",
+      "c) Almacenamiento inseguro de datos",
+      "d) Autenticación insegura"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La falta de bloqueos tras intentos fallidos o el uso de credenciales débiles facilitan la autenticación insegura[cite: 759, 764]."
+  },
+  {
+    "id": 130,
+    "question": "¿Qué control tiene como objetivo dificultar al máximo la realización de análisis dinámicos e instrumentación en tiempo de ejecución?",
+    "options": [
+      "a) MASVS-CRYPTO",
+      "b) MASVS-RESILIENCE",
+      "c) MASVS-DEVOPS",
+      "d) MASVS-STORAGE",
+      "e) MASVS-AUTH",
+      "f) MASVS-NETWORK"
+    ],
+    "correctAnswer": 1,
+    "explanation": "MASVS-RESILIENCE agrupa las medidas de ofuscación y anti-tampering para proteger el código de la manipulación[cite: 765, 767]."
+  },
+  {
+    "id": 131,
+    "question": "Un atacante obtiene acceso físico al dispositivo y extrae credenciales para acceder a la cuenta. ¿Qué amenaza es?",
+    "options": [
+      "a) Uso inadecuado de credenciales",
+      "b) Comunicación insegura",
+      "c) Validación de entrada / salida insuficiente",
+      "d) Seguridad inadecuada de la cadena de suministro",
+      "e) Protecciones binarias insuficientes",
+      "f) Controles de privacidad inadecuados"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El robo y reutilización de credenciales almacenadas localmente se define como uso inadecuado de credenciales[cite: 772, 775]."
+  },
+  {
+    "id": 132,
+    "question": "¿Cómo garantiza un servidor API que un consumidor tenga permisos para acceder a un recurso?",
+    "options": [
+      "a) Validando las respuestas incorrectas",
+      "b) Permitiendo acceso sin verificar los permisos",
+      "c) Autenticando mediante contraseñas simples",
+      "d) Verificando la clave API del consumidor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La validación de claves API permite al servidor identificar al consumidor y verificar sus permisos de acceso[cite: 781, 785]."
+  },
+  {
+    "id": 133,
+    "question": "¿Cómo puede un ataque de SSRF comprometer los sistemas internos de una API?",
+    "options": [
+      "a) Haciendo uso de claves API robadas",
+      "b) Manipulando la URL para acceder a servidores internos",
+      "c) Accediendo sin validación a las respuestas de la API",
+      "d) Utilizando contraseñas débiles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El ataque SSRF engaña al servidor para que realice peticiones a recursos internos protegidos detrás del firewall[cite: 786, 788]."
+  },
+  {
+    "id": 134,
+    "question": "El uso de múltiples versiones de API y la exposición de APIs de desarrollo públicas son ejemplos de:",
+    "options": [
+      "a) Configuración incorrecta de seguridad",
+      "b) Acceso sin restricciones a flujos comerciales sensibles",
+      "c) Gestión inadecuada del inventario",
+      "d) Falsificación de solicitudes del lado del servidor",
+      "e) Autorización de nivel de propiedad de objeto roto",
+      "f) Autorización de nivel de función rota"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La gestión inadecuada del inventario ocurre cuando se mantienen APIs obsoletas o de prueba sin el control adecuado[cite: 791, 795]."
+  },
+  {
+    "id": 135,
+    "question": "Ocurre cuando las APIs procesan URLs controladas por el usuario y obtienen recursos remotos sin validación.",
+    "options": [
+      "a) Falsificación de solicitudes del lado del servidor (SSRF)",
+      "b) Autorización de nivel de función rota",
+      "c) Configuración incorrecta de seguridad",
+      "d) Autorización de nivel de propiedad de objeto roto",
+      "e) Acceso sin restricciones a flujos comerciales sensibles",
+      "f) Gestión inadecuada del inventario"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Esta es la definición clásica de SSRF: forzar al servidor a interactuar con destinos no validados[cite: 799, 801]."
+  },
+  {
+    "id": 136,
+    "question": "¿Qué debe hacer el cliente en la nube para asegurar sus datos si el proveedor ya protege la infraestructura?",
+    "options": [
+      "a) Dejar la protección de datos en manos del proveedor",
+      "b) Descartar las aplicaciones no críticas",
+      "c) Sólo asegurar los servicios de almacenamiento",
+      "d) Proteger las aplicaciones y datos en la nube"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bajo el modelo de responsabilidad compartida, el cliente es responsable de asegurar sus aplicaciones y la información que procesan[cite: 807, 812]."
+  },
+  {
+    "id": 137,
+    "question": "¿Qué estrategia minimiza errores en las fases iniciales del desarrollo DevOps?",
+    "options": [
+      "a) Implementar pruebas automatizadas y monitoreo en todas las fases",
+      "b) Ignorar la automatización de pruebas hasta terminar",
+      "c) Hacer revisiones de código sólo al final",
+      "d) Sólo hacer pruebas al final del ciclo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La automatización y el monitoreo continuo desde el inicio permiten detectar fallos de forma temprana (Shift Left)[cite: 813, 815]."
+  },
+  {
+    "id": 138,
+    "question": "¿Cuál es el riesgo de no tener en cuenta el aislamiento del contenedor en servicios en la nube?",
+    "options": [
+      "a) La infraestructura de la nube se volverá más accesible",
+      "b) Vulnerabilidades que pueden comprometer la infraestructura",
+      "c) El servicio no se podrá ejecutar correctamente",
+      "d) El acceso al servicio será más rápido"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Un aislamiento deficiente puede permitir que un atacante escape del contenedor y comprometa el host o la red interna[cite: 819, 822]."
+  },
+  {
+    "id": 139,
+    "question": "¿Qué tipo de prueba detecta vulnerabilidades en el sistema durante el tiempo de ejecución?",
+    "options": [
+      "a) Pruebas unitarias",
+      "b) Pruebas dinámicas (DAST)",
+      "c) Pruebas estáticas (SAST)",
+      "d) Pruebas de rendimiento"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Las herramientas DAST analizan la aplicación mientras está corriendo para encontrar fallos que el análisis estático no ve[cite: 825, 828]."
+  },
+  {
+    "id": 140,
+    "question": "Si un equipo de IA usa datos para un nuevo propósito, ¿qué debe hacer para cumplir con el GDPR?",
+    "options": [
+      "a) Anonimizar los datos sin notificación",
+      "b) Continuar usando los datos bajo el consentimiento previo",
+      "c) Modificar el consentimiento de manera automática",
+      "d) Notificar a los usuarios y solicitar nuevo consentimiento"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cualquier cambio en la finalidad del tratamiento de datos requiere una nueva autorización explícita del usuario[cite: 831, 836]."
+  },
+  {
+    "id": 141,
+    "question": "Aplicar técnicas de normalización y eliminar valores atípicos antes de entrenar un modelo es una práctica de:",
+    "options": [
+      "a) Limpieza de datos",
+      "b) Consentimiento explícito",
+      "c) Auditorías periódicas",
+      "d) Uso de datos sintéticos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La limpieza de datos asegura la calidad y consistencia de la información utilizada en el entrenamiento del modelo[cite: 837, 840]."
+  },
+  {
+    "id": 142,
+    "question": "¿Cómo ayudan las pruebas de caja blanca a mejorar un modelo de IA?",
+    "options": [
+      "a) Permiten balancear el conjunto de datos",
+      "b) Detectan ataques externos",
+      "c) Permiten entender cómo el modelo llega a sus decisiones",
+      "d) Miden la precisión del modelo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El análisis de caja blanca ofrece visibilidad sobre la lógica interna del modelo, facilitando su explicabilidad[cite: 844, 847]."
+  },
+  {
+    "id": 143,
+    "question": "Para abordar sesgos en las predicciones de un modelo de IA, OWASP recomienda:",
+    "options": [
+      "a) Validar el entorno de operación del modelo",
+      "b) Probar el modelo con conjuntos de datos balanceados",
+      "c) Implementar pruebas adversariales",
+      "d) Realizar auditorías regulares del modelo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El uso de datos balanceados asegura que el modelo no favorezca ni discrimine injustamente a ciertos grupos[cite: 849, 852]."
+  },
+  {
+    "id": 144,
+    "question": "Usar información personal sin detallar la base legal ni informar al usuario viola:",
+    "options": [
+      "a) La restricción del acceso a los datos",
+      "b) La anonimación de los datos",
+      "c) El principio de aprendizaje federado",
+      "d) Las regulaciones sobre especificación de finalidad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La normativa exige definir claramente para qué se usarán los datos y bajo qué amparo legal[cite: 855, 860]."
+  },
+  {
+    "id": 145,
+    "question": "¿Qué práctica debió implementarse para evitar que un modelo de IA discrimine debido a datos sesgados?",
+    "options": [
+      "a) Plataforma de gestión de consentimiento",
+      "b) Pruebas de sesgo",
+      "c) Derecho de oposición",
+      "d) Uso de datos sintéticos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Las pruebas de sesgo identifican disparidades en las decisiones del modelo antes de su despliegue[cite: 861, 864]."
+  },
+  {
+    "id": 146,
+    "question": "Según los requerimientos de manejo de errores, el diseño de excepciones debe:",
+    "options": [
+      "a) Revisar todos los mensajes",
+      "b) Manejar explicitamente con bloques try, catch y finally",
+      "c) Dejar mensajes genéricos",
+      "d) Informar al usuario de detalles internos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El uso de estructuras formales de control asegura que la aplicación se recupere de fallos de forma controlada[cite: 867, 869]."
+  },
+  {
+    "id": 147,
+    "question": "¿Qué acción aumenta el riesgo de ataques en entornos informáticos?",
+    "options": [
+      "a) Limitar derechos de acceso",
+      "b) Ignorar principios de seguridad en instalación",
+      "c) Prohibir acceso administrativo",
+      "d) Desactivar servicios innecesarios"
+    ],
+    "correctAnswer": 1,
+    "explanation": "No seguir estándares de seguridad durante la configuración inicial deja puertas abiertas para los atacantes[cite: 872, 874]."
+  },
+  {
+    "id": 148,
+    "question": "¿Qué medida es un ejemplo de seguridad física?",
+    "options": [
+      "a) Software antivirus",
+      "b) Autenticación de dos factores",
+      "c) Tarjetas de control de acceso",
+      "d) Firewall"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Las tarjetas de acceso controlan físicamente quién puede entrar a instalaciones críticas como centros de datos[cite: 877, 880]."
+  },
+  {
+    "id": 149,
+    "question": "Si una aplicación compila, pasa el análisis estático y la revisión de código, ¿es correcto afirmar que es 100% segura?",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 0,
+    "explanation": "La seguridad absoluta no existe; siempre pueden aparecer vulnerabilidades en tiempo de ejecución o ataques de día cero[cite: 882, 886]."
+  },
+  {
+    "id": 150,
+    "question": "¿Qué métrica define el nivel de servicio y tiempo ofrecido cuyo incumplimiento puede generar sanciones?",
+    "options": [
+      "a) RPCL",
+      "b) RCO",
+      "c) SLA (Service Level Agreement)",
+      "d) RTA",
+      "e) MTD",
+      "f) RTO"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El SLA es el acuerdo contractual que establece los tiempos de disponibilidad y las penalizaciones por incumplimiento[cite: 888, 892]."
+  },
+
+  {
+    "id": 151,
+    "question": "Se requiere cifrar un gran volumen de información en poco tiempo. ¿Qué tipo de algoritmo utilizarías?",
+    "options": [
+      "a) Cifrado simétrico",
+      "b) Curva elíptica",
+      "c) Ofuscación",
+      "d) Hash",
+      "e) Hash + salt value",
+      "f) Cifrado asimétrico"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El cifrado simétrico es significativamente más rápido que el asimétrico, lo que lo hace ideal para procesar grandes cantidades de datos en poco tiempo[cite: 896, 897, 899]."
+  },
+  {
+    "id": 152,
+    "question": "¿A qué requerimientos se refiere el establecimiento de acciones bloqueadas o permitidas basadas en roles o reglas?",
+    "options": [
+      "a) Requerimientos de manejo de configuraciones",
+      "b) Requerimientos de autenticación",
+      "c) Requerimientos de manejo de errores",
+      "d) Requerimientos de confidencialidad",
+      "e) Requerimientos de integridad",
+      "f) Requerimientos de autorización"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Los requerimientos de autorización definen los permisos y restricciones de acceso para las entidades dentro de un sistema[cite: 905, 906, 913]."
+  },
+  {
+    "id": 153,
+    "question": "¿Qué es un ataque de autenticación insuficiente?",
+    "options": [
+      "a) Prueba de contraseñas con diccionario",
+      "b) Modificar privilegios de usuario",
+      "c) Acceso no autorizado sin autenticación",
+      "d) Recuperación de contraseña"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Se refiere a la posibilidad de que un atacante acceda a recursos protegidos sin pasar por un proceso de validación de identidad[cite: 914, 917]."
+  },
+  {
+    "id": 154,
+    "question": "¿Qué es fundamental para garantizar un diseño seguro?",
+    "options": [
+      "a) Modelado de amenazas y evaluación constante",
+      "b) No utilizar claves criptográficas",
+      "c) Uso de encabezados predeterminados",
+      "d) Hardening de servidores"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Un diseño seguro requiere identificar amenazas proactivamente y evaluar los riesgos de manera continua durante el desarrollo[cite: 919, 920]."
+  },
+  {
+    "id": 155,
+    "question": "Realizar un inventario de versiones de componentes e inspección estática de código logra impedir que se materialice la amenaza de SSRF.",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 0,
+    "explanation": "Es falso; el inventario previene componentes obsoletos, pero el SSRF requiere validación de URLs y control de peticiones del lado del servidor[cite: 924, 925, 926]."
+  },
+  {
+    "id": 156,
+    "question": "Usar un mecanismo de autenticación único centralizado con MFA y RBAC impide materializar la amenaza de:",
+    "options": [
+      "a) Falsificación de solicitudes del lado del servidor",
+      "b) Fallos de integridad de software y datos",
+      "c) Inyección",
+      "d) Fallos de integridad de software y datos",
+      "e) Errores de identificación y autenticación",
+      "f) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 4,
+    "explanation": "El MFA y la gestión centralizada de accesos son controles directos contra fallos en la identificación de usuarios[cite: 928, 934]."
+  },
+  {
+    "id": 157,
+    "question": "Un atacante intercepta datos transmitidos entre una aplicación móvil y su servidor. ¿Qué problema de seguridad es este?",
+    "options": [
+      "a) Configuración incorrecta de seguridad",
+      "b) Protección binaria insuficiente",
+      "c) Autenticación insegura",
+      "d) Comunicación insegura"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La interceptación de datos en tránsito ocurre cuando no se utiliza cifrado adecuado (como TLS) en la comunicación[cite: 936, 940]."
+  },
+  {
+    "id": 158,
+    "question": "¿Qué publicación reúne un conjunto completo de controles para evaluar la seguridad de las aplicaciones móviles?",
+    "options": [
+      "a) OWASP Top 10",
+      "b) PCI-DSS",
+      "c) MASTG",
+      "d) OWASP Mobile Top 10",
+      "e) MASVS (Mobile Application Security Verification Standard)",
+      "f) MITRE SHIELD"
+    ],
+    "correctAnswer": 4,
+    "explanation": "El MASVS es el estándar de referencia de OWASP para establecer requisitos de seguridad en aplicaciones móviles[cite: 941, 946]."
+  },
+  {
+    "id": 159,
+    "question": "Un usuario sin autorización obtiene acceso a funcionalidades administrativas en una aplicación móvil. ¿Qué vulnerabilidad se explota?",
+    "options": [
+      "a) Uso incorrecto de credenciales",
+      "b) Autenticación / autorización insegura",
+      "c) Validación de entrada insuficiente",
+      "d) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Este fallo permite que un usuario escale privilegios o acceda a funciones que no corresponden a su rol[cite: 948, 951]."
+  },
+  {
+    "id": 160,
+    "question": "¿Cuál de las siguientes no representa un área crítica de la superficie de ataque móvil según OWASP MASVS?",
+    "options": [
+      "a) MASVS-DEVOPS",
+      "b) MASVS-AUTH",
+      "c) MASVS-CRYPTO",
+      "d) MASVS-NETWORK",
+      "e) MASVS-PLATFORM",
+      "f) MASVS-STORAGE"
+    ],
+    "correctAnswer": 0,
+    "explanation": "MASVS-DEVOPS no es una de las categorías estándar del MASVS enfocadas en la superficie de ataque de la aplicación[cite: 954, 955]."
+  },
+  {
+    "id": 161,
+    "question": "Atacantes prueban sistemáticamente combinaciones de claves para descifrar datos. ¿Qué amenaza se describe?",
+    "options": [
+      "a) Criptografia insuficiente (ataque de fuerza bruta)",
+      "b) Controles de privacidad inadecuados",
+      "c) Autenticación / autorización insegura",
+      "d) Uso inadecuado de credenciales",
+      "e) Comunicación insegura",
+      "f) Validación de entrada insuficiente"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El intento sistemático de adivinar claves o contraseñas es la base del ataque de fuerza bruta[cite: 961, 963]."
+  },
+  {
+    "id": 162,
+    "question": "Un atacante logra obtener acceso a un servicio API sin necesidad de autenticación. ¿Qué vulnerabilidad se explota?",
+    "options": [
+      "a) Autenticación rota",
+      "b) Acceso no autorizado a flujos sensibles",
+      "c) Autorización de función rota",
+      "d) Consumo de recursos sin restricción"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Si se puede omitir el proceso de identificación para usar un servicio protegido, la autenticación está rota[cite: 969, 971]."
+  },
+  {
+    "id": 163,
+    "question": "¿Qué es 'unrestricted file source consumption'?",
+    "options": [
+      "a) La protección de recursos en el servidor",
+      "b) El uso eficiente de recursos en una API",
+      "c) El consumo de recursos sin restricciones que puede degradar el servicio",
+      "d) El uso de recursos sólo por administradores"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Se refiere a la falta de límites en el uso de recursos, lo que puede ser aprovechado para ataques DoS[cite: 975, 978]."
+  },
+  {
+    "id": 164,
+    "question": "Implementar límites, cuotas y monitorear el uso de recursos son soluciones ante:",
+    "options": [
+      "a) Falsificación de solicitudes del lado del servidor",
+      "b) Gestión inadecuada del inventario",
+      "c) Configuración incorrecta de seguridad",
+      "d) Acceso sin restricciones a flujos comerciales sensibles",
+      "e) Autorización de nivel de propiedad de objeto roto",
+      "f) Consumo de recursos sin restricciones"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Estas medidas aseguran la disponibilidad del sistema al prevenir el agotamiento de recursos[cite: 980, 981, 982, 989]."
+  },
+  {
+    "id": 165,
+    "question": "¿Cuál es el impacto de omitir la automatización de la seguridad en la integración continua?",
+    "options": [
+      "a) Los contenedores se desarrollan más rápido",
+      "b) Aumento de los riesgos por errores humanos",
+      "c) El sistema operativo se actualizará automáticamente",
+      "d) El proceso de integración se acelera"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La falta de pruebas automatizadas incrementa la probabilidad de que se introduzcan vulnerabilidades inadvertidamente[cite: 990, 992]."
+  },
+  {
+    "id": 166,
+    "question": "En una revisión de seguridad de contenedores, ¿qué aspecto debe evaluarse primero?",
+    "options": [
+      "a) La cantidad de tráfico de red",
+      "b) El tamaño de las imágenes",
+      "c) El número de contenedores utilizados",
+      "d) La seguridad del host del contenedor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Si el host que aloja los contenedores no es seguro, toda la infraestructura de contenedores está en riesgo[cite: 995, 999]."
+  },
+  {
+    "id": 167,
+    "question": "¿Qué debe hacerse para asegurar que las políticas de seguridad estén actualizadas antes de implementar una app?",
+    "options": [
+      "a) Implementar sin hacer ninguna revisión",
+      "b) Sólo hacer pruebas de seguridad a posteriori",
+      "c) Ignorar las políticas hasta después del despliegue",
+      "d) Revisar todas las políticas de seguridad antes del despliegue"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La validación preventiva de políticas evita errores de configuración en el entorno de producción[cite: 1000, 1005]."
+  },
+  {
+    "id": 168,
+    "question": "¿Qué práctica DevOps asegura que el código sea probado automáticamente y acelera el despliegue?",
+    "options": [
+      "a) Pruebas manuales",
+      "b) Infraestructura como código (IaC)",
+      "c) Entrega continua (CD)",
+      "d) Integración continua (CI)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La Integración Continua (CI) se enfoca en la automatización de la construcción y las pruebas del código[cite: 1006, 1011]."
+  },
+  {
+    "id": 169,
+    "question": "Una organización detecta ataques a su consola de gestión en la nube. ¿Qué medida debe implementar?",
+    "options": [
+      "a) Controlar estrictamente el acceso con privilegios a la consola",
+      "b) Automatizar los scripts de aprovisionamiento",
+      "c) Realizar pruebas estáticas (SAST)",
+      "d) Utilizar claves SSH incrustadas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El control de acceso privilegiado es vital para proteger la administración de los recursos en la nube[cite: 1012, 1014]."
+  },
+  {
+    "id": 170,
+    "question": "¿Qué problema surge al entrenar un modelo de contratación con datos históricamente sesgados?",
+    "options": [
+      "a) No tendría efectos negativos",
+      "b) Tomará decisiones justas",
+      "c) Aprenderá sólo de los mejores candidatos",
+      "d) Podría perpetuar desigualdades o tomar decisiones injustas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los modelos de IA reflejan los sesgos presentes en sus datos de entrenamiento, lo que puede llevar a discriminación[cite: 1018, 1023]."
+  },
+  {
+    "id": 171,
+    "question": "¿Qué interfaz permite a los usuarios gestionar su consentimiento y eliminación de datos en sistemas de IA?",
+    "options": [
+      "a) Interfaz para revisión de seguridad",
+      "b) Interfaz para analizar el uso de datos",
+      "c) Interfaz para solicitudes de eliminación de datos",
+      "d) Interfaz para reportar vulnerabilidades"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Es un mecanismo necesario para cumplir con derechos como el de supresión o revocación de consentimiento[cite: 1024, 1028]."
+  },
+  {
+    "id": 172,
+    "question": "¿Qué elemento es clave para realizar auditorías de decisiones según OWASP en IA?",
+    "options": [
+      "a) Entrenar el modelo con datos balanceados",
+      "b) Tener acceso a los registros detallados",
+      "c) Probar el modelo con datos sensibles",
+      "d) Usar frameworks específicos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sin registros detallados (logs) de la actividad del modelo, es imposible auditar cómo se llegó a una decisión[cite: 1030, 1032]."
+  },
+  {
+    "id": 173,
+    "question": "¿Qué recomienda OWASP para mitigar riesgos y mejorar la comprensión de las decisiones del modelo de IA?",
+    "options": [
+      "a) Reducir los datos recolectados",
+      "b) Proveer explicaciones comprensibles mediante LIME / SHAP",
+      "c) Realizar auditorías periódicas",
+      "d) Mantener registros cifrados"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Estas herramientas de explicabilidad ayudan a entender la lógica de 'caja negra' de los modelos complejos[cite: 1035, 1037]."
+  },
+  {
+    "id": 174,
+    "question": "Un vehículo autónomo falla por cambios sutiles en señales de tráfico no detectables por humanos. ¿Qué ataque es?",
+    "options": [
+      "a) Ataque adversarial",
+      "b) Envenenamiento de datos",
+      "c) Filtración de información",
+      "d) Inyección de código"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Los ataques adversariales utilizan perturbaciones mínimas para engañar a los algoritmos de visión artificial[cite: 1040, 1042]."
+  },
+  {
+    "id": 175,
+    "question": "Se simulan ataques en un sistema para ver cómo responde el modelo a entradas manipuladas. ¿Qué prueba es?",
+    "options": [
+      "a) Pruebas de vulnerabilidad",
+      "b) Evaluación de riesgos",
+      "c) Pruebas de caja blanca",
+      "d) Monitoreo continuo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Las pruebas de vulnerabilidad buscan identificar debilidades explotables mediante simulaciones de ataque[cite: 1046, 1047]."
+  },
+  {
+    "id": 176,
+    "question": "¿Qué herramienta protege aplicaciones móviles cuando los empleados acceden remotamente?",
+    "options": ["a) Un antivirus", "b) Un firewall", "c) Una VPN", "d) Un IDS"],
+    "correctAnswer": 2,
+    "explanation": "La VPN crea un túnel seguro que protege los datos durante la conexión remota a redes corporativas[cite: 1051, 1054]."
+  },
+  {
+    "id": 177,
+    "question": "Una aplicación Java en Tomcat no personaliza pantallas de error ni gestiona errores. ¿Qué principio se incumple?",
+    "options": [
+      "a) Diseño abierto",
+      "b) Menor privilegio",
+      "c) Defensa en profundidad",
+      "d) Separación de responsabilidades",
+      "e) Fallo seguro",
+      "f) Economía de mecanismos"
+    ],
+    "correctAnswer": 4,
+    "explanation": "El principio de fallo seguro indica que, ante un error, el sistema debe quedar en un estado seguro y no exponer datos internos[cite: 1056, 1057, 1062]."
+  },
+  {
+    "id": 178,
+    "question": "¿Qué técnica transforma una entrada potencialmente peligrosa en una entrada inocua?",
+    "options": [
+      "a) Sanitización",
+      "b) Validación de salida",
+      "c) Refactoring",
+      "d) Rebuild",
+      "e) Recopilación",
+      "f) Validación de entrada"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La sanitización elimina o neutraliza caracteres peligrosos de los datos ingresados por el usuario[cite: 1067, 1069]."
+  },
+  {
+    "id": 179,
+    "question": "¿Qué requerimiento permite investigar qué pasó en un sistema para detectar actividades anormales?",
+    "options": [
+      "a) Requerimiento de autenticación",
+      "b) Requerimiento de confidencialidad",
+      "c) Requerimiento de manejo de errores",
+      "d) Requerimiento de manejo de configuraciones",
+      "e) Requerimiento de integridad",
+      "f) Requerimiento de seguimiento"
+    ],
+    "correctAnswer": 5,
+    "explanation": "El requerimiento de seguimiento (o auditoría) asegura que existan trazas de las acciones realizadas en el sistema[cite: 1075, 1076, 1083]."
+  },
+  {
+    "id": 180,
+    "question": "¿A qué tipo de criterios pertenecen las métricas RPO, RTO y MTD?",
+    "options": [
+      "a) Requerimiento de manejo de errores",
+      "b) Requerimiento de autenticación",
+      "c) Requerimiento de confidencialidad",
+      "d) Requerimiento de manejo de configuraciones",
+      "e) Requerimiento de disponibilidad",
+      "f) Requerimiento de integridad"
+    ],
+    "correctAnswer": 4,
+    "explanation": "Estas métricas son fundamentales para planificar la recuperación ante desastres y asegurar la continuidad del servicio[cite: 1084, 1085, 1090]."
+  },
+
+  {
+    "id": 181,
+    "question": "¿Qué puede causar una brecha de seguridad de datos en una base de datos?",
+    "options": [
+      "a) Baja conectividad de red",
+      "b) Uso excesivo de cifrado",
+      "c) Falta de personal en la base de datos",
+      "d) No aplicar parches de seguridad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La falta de actualización y aplicación de parches deja vulnerabilidades abiertas que los atacantes pueden explotar[cite: 1092, 1096]."
+  },
+  {
+    "id": 182,
+    "question": "¿Qué es muy importante para una buena seguridad de la información?",
+    "options": [
+      "a) El tamaño de la red empresarial",
+      "b) El uso de software de seguridad de última generación",
+      "c) El número de políticas de seguridad",
+      "d) La capacitación y concientización del personal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El factor humano es clave; un personal capacitado reduce significativamente los riesgos operativos[cite: 1097, 1101]."
+  },
+  {
+    "id": 183,
+    "question": "¿Cuál es el objetivo principal de los ciberataques?",
+    "options": [
+      "a) Robar hardware de la empresa",
+      "b) Destruir la infraestructura",
+      "c) Obtener información confidencial",
+      "d) Obtener datos, dinero o destruir la reputación"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Los atacantes buscan beneficios económicos, robo de información o causar daños reputacionales a la organización[cite: 1102, 1106]."
+  },
+  {
+    "id": 184,
+    "question": "¿Cómo se puede prevenir que las entradas de los usuarios contengan caracteres peligrosos?",
+    "options": [
+      "a) Usando HTTPS",
+      "b) Almacenando los datos sin cifrar",
+      "c) Desinfectando las entradas",
+      "d) Desactivando la validación"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La desinfección o sanitización de entradas elimina caracteres que podrían ser interpretados como comandos maliciosos[cite: 1107, 1110]."
+  },
+  {
+    "id": 185,
+    "question": "¿Cuál es una de las mejores prácticas para asegurar una base de datos?",
+    "options": [
+      "a) No aplicar cifrado a los datos",
+      "b) Eliminar las bases de datos antiguas",
+      "c) Utilizar la versión más antigua del software",
+      "d) Proteger todos los datos con cifrado"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El cifrado de datos en reposo y en tránsito es fundamental para mantener la confidencialidad de la información[cite: 1112, 1116]."
+  },
+  {
+    "id": 186,
+    "question": "¿Cuál de las siguientes vulnerabilidades surge por una persistencia de sesión incorrecta?",
+    "options": [
+      "a) Secuestro de sesión",
+      "b) Administración de sesiones rotas",
+      "c) Fallas de escaneo dinámico",
+      "d) Ataques de lógica de aplicaciones"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Una gestión deficiente de los identificadores de sesión permite que atacantes comprometan cuentas activas[cite: 1117, 1119]."
+  },
+  {
+    "id": 187,
+    "question": "En una arquitectura de N capas, si el frontend es inseguro y las capas profundas no validan solicitudes meticulosamente, ¿cuál es la principal amenaza?",
+    "options": [
+      "a) Errores criptográficos",
+      "b) Falsificando las solicitudes del lado del servidor",
+      "c) Diseño inseguro",
+      "d) Configuración incorrecta de seguridad",
+      "e) Componentes vulnerables y obsoletos",
+      "f) Control de acceso roto"
+    ],
+    "correctAnswer": 5,
+    "explanation": "Confiar ciegamente en las capas superiores sin controles de acceso en las capas internas expone los recursos a accesos no autorizados[cite: 1122, 1131]."
+  },
+  {
+    "id": 188,
+    "question": "¿Qué tipo de prueba se enfoca en validar el comportamiento del sistema ante las acciones que realiza un atacante?",
+    "options": [
+      "a) Pruebas de regresión",
+      "b) Pruebas unitarias",
+      "c) Pruebas de penetración",
+      "d) Pruebas de rendimiento",
+      "e) Pruebas lógicas",
+      "f) Pruebas de seguridad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Las pruebas de penetración simulan ataques reales para identificar debilidades en los controles de seguridad[cite: 1132, 1135]."
+  },
+  {
+    "id": 189,
+    "question": "Usar componentes de fuentes oficiales mediante comunicación segura ayuda a impedir:",
+    "options": [
+      "a) Componentes vulnerables y obsoletos",
+      "b) Fallos de integridad de software y datos",
+      "c) Errores de identificación y autenticación",
+      "d) Errores de registro y supervisión de seguridad",
+      "e) Configuración incorrecta de seguridad",
+      "f) Falsificación de solicitudes del lado del servidor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Garantiza que el software no haya sido alterado durante su adquisición o implementación[cite: 1139, 1142]."
+  },
+  {
+    "id": 190,
+    "question": "Un atacante se aprovecha de un punto de entrada no validado y realiza una inyección XSS. ¿A qué vulnerabilidad corresponde?",
+    "options": [
+      "a) Validación de entrada insuficiente",
+      "b) Criptografía insuficiente",
+      "c) Protección binaria insuficiente",
+      "d) Almacenamiento inseguro de datos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El XSS es una consecuencia directa de no filtrar ni validar correctamente lo que el usuario envía a la aplicación[cite: 1147, 1149]."
+  },
+  {
+    "id": 191,
+    "question": "Se requiere una aplicación para Android e iOS con un solo código base. ¿Qué enfoque debería usarse?",
+    "options": [
+      "a) Desarrollo nativo para cada plataforma",
+      "b) Desarrollo híbrido",
+      "c) Sólo desarrollo para Android",
+      "d) Aplicación web"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El desarrollo híbrido permite reutilizar código para múltiples sistemas operativos móviles[cite: 1153, 1156]."
+  },
+  {
+    "id": 192,
+    "question": "No implementar una gestión adecuada de las sesiones de usuario en una aplicación móvil resulta en:",
+    "options": [
+      "a) Autenticación insegura",
+      "b) Almacenamiento inseguro de datos",
+      "c) Criptografía insuficiente",
+      "d) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La mala gestión de sesiones compromete la persistencia de la identidad del usuario, resultando en autenticación insegura[cite: 1159, 1161]."
+  },
+  {
+    "id": 193,
+    "question": "¿A qué categoría corresponde la medida de seguridad conocida como ofuscación de código?",
+    "options": [
+      "a) MASVS-DEVOPS",
+      "b) MASVS-RESILIENCE",
+      "c) MASVS-AUTH",
+      "d) MASVS-STORAGE",
+      "e) MASVS-NETWORK",
+      "f) MASVS-CRYPTO"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La ofuscación es parte de la categoría de resiliencia para dificultar la ingeniería inversa[cite: 1165, 1167]."
+  },
+  {
+    "id": 194,
+    "question": "¿Qué acción debe realizarse cuando se actualiza una API?",
+    "options": [
+      "a) Exponer la API sin controles de acceso",
+      "b) Comprobar si los cambios son compatibles con las versiones anteriores",
+      "c) Desactivar la seguridad mientras se actualiza",
+      "d) No realizar pruebas previas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Es vital asegurar la continuidad operativa verificando la compatibilidad hacia atrás[cite: 1172, 1174]."
+  },
+  {
+    "id": 195,
+    "question": "¿Qué tipo de vulnerabilidades permiten al atacante acceder a objetos de datos cuyo acceso debería haberse restringido?",
+    "options": [
+      "a) Falsificación de solicitudes del lado del servidor",
+      "b) Autorización de nivel de objeto roto",
+      "c) Consumo de recursos sin restricciones",
+      "d) Configuración incorrecta de seguridad",
+      "e) Gestión inadecuada del inventario",
+      "f) Acceso sin restricciones a flujos comerciales sensibles"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ocurre cuando no se valida que el usuario actual tenga permiso sobre el identificador del objeto solicitado[cite: 1177, 1179]."
+  },
+  {
+    "id": 196,
+    "question": "Monitorear el acceso a flujos comerciales confidenciales y realizar pruebas de penetración periódicas soluciona:",
+    "options": [
+      "a) Acceso sin restricciones a flujos comerciales sensibles",
+      "b) Autorización de nivel de propiedad de objeto roto",
+      "c) Gestión inadecuada del inventario",
+      "d) Autorización de nivel de función rota",
+      "e) Falsificación de solicitudes del lado del servidor",
+      "f) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Estas medidas ayudan a detectar y mitigar el abuso de procesos de negocio críticos[cite: 1184, 1187]."
+  },
+  {
+    "id": 197,
+    "question": "Un contenedor ha sido comprometido. ¿Cuál es la primera acción que debería tomarse?",
+    "options": [
+      "a) Desplegar el contenedor nuevamente sin revisar los cambios",
+      "b) Revisar los logs y rastrear la vulnerabilidad",
+      "c) Eliminar todos los contenedores inmediatamente",
+      "d) Cambiar la configuración sin investigar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La investigación de logs es esencial para entender el origen del compromiso antes de restaurar el servicio[cite: 1193, 1195]."
+  },
+  {
+    "id": 198,
+    "question": "Para asegurar que los cambios de infraestructura estén versionados y sean fácilmente reversibles, se usa:",
+    "options": [
+      "a) Crear configuraciones de archivos independientes",
+      "b) Infraestructura como código (IaC)",
+      "c) Evitar la gestión de la infraestructura virtual",
+      "d) Configuración manual de la infraestructura"
+    ],
+    "correctAnswer": 1,
+    "explanation": "IaC permite aplicar principios de desarrollo (como git) a la gestión de servidores y redes[cite: 1198, 1201]."
+  },
+  {
+    "id": 199,
+    "question": "¿Cuál es la función principal de la gestión de secretos en un entorno digital?",
+    "options": [
+      "a) Automatizar procesos de desarrollo",
+      "b) Monitorizar el tráfico de red",
+      "c) Realizar copias de seguridad de las bases de datos",
+      "d) Almacenar y gestionar de manera segura las credenciales de autenticación"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Garantiza que contraseñas y llaves no estén expuestas en texto plano en el código o servidores[cite: 1204, 1208]."
+  },
+  {
+    "id": 200,
+    "question": "El proceso de realizar un análisis de los patrones de datos y su normalización es parte de:",
+    "options": [
+      "a) Crear un modelo sin revisar los datos",
+      "b) Limpieza de datos",
+      "c) Asegurarse de que los datos no contienen errores sin proceso",
+      "d) Ignorar los valores atípicos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La limpieza mejora la calidad del entrenamiento de modelos de IA al eliminar ruido e inconsistencias[cite: 1209, 1211]."
+  },
+  {
+    "id": 201,
+    "question": "¿Qué práctica ayuda a garantizar que un modelo de IA sea resistente a manipulaciones externas?",
+    "options": [
+      "a) Supervisar métricas clave",
+      "b) Implementar pruebas adversariales",
+      "c) Realizar pruebas de caja blanca",
+      "d) Utilizar OWASP ZAP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Las pruebas adversariales simulan intentos de engaño al modelo para fortalecer sus fronteras de decisión[cite: 1214, 1216]."
+  },
+  {
+    "id": 202,
+    "question": "Crear perfiles demográficos con datos de rostros sin consentimiento previo ignora el principio de:",
+    "options": [
+      "a) El uso de aprendizaje federado",
+      "b) La seguridad en el almacenamiento de datos personales",
+      "c) La especificación de finalidad y consentimiento informado",
+      "d) La auditoría de los datos recopilados"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Se debe informar explícitamente para qué se usarán los datos biométricos[cite: 1219, 1223]."
+  },
+  {
+    "id": 203,
+    "question": "Eliminar datos maliciosos antes de que sean utilizados para entrenar un modelo es una medida de:",
+    "options": [
+      "a) Defensa adversarial",
+      "b) Pruebas de caja negra",
+      "c) Verificación y limpieza de datos",
+      "d) Monitoreo de comportamiento"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Previene el envenenamiento del modelo asegurando la integridad del set de entrenamiento[cite: 1225, 1230]."
+  },
+  {
+    "id": 204,
+    "question": "¿Qué tipo de análisis de código incluye la inspección sin ejecutar el programa? (selección múltiple)",
+    "options": [
+      "a) Sandboxing",
+      "b) Análisis de código estático",
+      "c) Análisis de código dinámico",
+      "d) Revisión de código",
+      "e) Sanitización de entradas",
+      "f) Depuración (Debugging)"
+    ],
+    "correctAnswer": [1, 3],
+    "explanation": "Tanto el análisis estático (herramientas) como la revisión de código (manual) no requieren la ejecución del software[cite: 1232, 1234, 1236]."
+  },
+  {
+    "id": 205,
+    "question": "¿Cuál es un ejemplo de mala práctica en gestión de claves criptográficas?",
+    "options": [
+      "a) Realizar rotaciones frecuentes de claves",
+      "b) Destruir las claves de forma correcta",
+      "c) Almacenar la clave criptográfica junto con los datos en una cinta de respaldo",
+      "d) Utilizar claves largas y seguras"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Almacenar la llave con los datos cifrados equivale a dejar la llave puesta en la cerradura[cite: 1239, 1242]."
+  },
+  {
+    "id": 206,
+    "question": "Se desea crear una aplicación con experiencia fluida usando funciones específicas de hardware como la cámara. ¿Qué es más adecuado?",
+    "options": [
+      "a) Desarrollo nativo",
+      "b) Desarrollo híbrido",
+      "c) Desarrollo web",
+      "d) Desarrollo en la nube"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El desarrollo nativo ofrece el mejor acceso y rendimiento para las capacidades físicas del dispositivo[cite: 1244, 1246]."
+  },
+  {
+    "id": 207,
+    "question": "Un atacante manipula el código de una app móvil para insertar spyware. ¿A qué categoría de riesgo corresponde?",
+    "options": [
+      "a) Almacenamiento de datos inseguro",
+      "b) Configuración incorrecta de seguridad",
+      "c) Seguridad inadecuada de la cadena de suministro",
+      "d) Autenticación insegura"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La alteración de artefactos de software por terceros indica fallos en la cadena de suministro[cite: 1250, 1253]."
+  },
+  {
+    "id": 208,
+    "question": "Para crear una app que funcione en Android e iOS sin duplicar código, se recomienda:",
+    "options": [
+      "a) Desarrollo híbrido",
+      "b) Desarrollo web",
+      "c) Desarrollo nativo",
+      "d) Aplicación híbrida personalizada"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El enfoque híbrido permite mantener un único repositorio de código para múltiples plataformas[cite: 1255, 1257]."
+  },
+  {
+    "id": 209,
+    "question": "¿Qué enfoque reduce la vulnerabilidad a fallos de seguridad?",
+    "options": [
+      "a) Evitar la automatización de pruebas de seguridad",
+      "b) Integrar prácticas de DevOps en todo el ciclo de vida",
+      "c) Eliminar el uso de herramientas de seguridad",
+      "d) Realizar pruebas de seguridad sólo al final"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La seguridad integrada (DevSecOps) asegura que los fallos se detecten y corrijan tempranamente[cite: 1261, 1263]."
+  },
+  {
+    "id": 210,
+    "question": "¿Qué práctica de seguridad se debe implementar al configurar la infraestructura en la nube?",
+    "options": [
+      "a) Dejar las claves de acceso expuestas en el código fuente",
+      "b) Proteger las claves SSH de las APIs utilizadas en el código",
+      "c) Ignorar las claves API",
+      "d) No verificar las claves SSH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Proteger las llaves de acceso previene que atacantes tomen el control total de la infraestructura[cite: 1266, 1268]."
+  },
+  {
+    "id": 211,
+    "question": "¿Cuál es la relevancia de incorporar pruebas de seguridad en todas las etapas del SDLC?",
+    "options": [
+      "a) Para evitar la formación de equipos de seguridad",
+      "b) Para eliminar todos los riesgos",
+      "c) Para facilitar la implementación",
+      "d) Para reducir costos en fases avanzadas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Detectar vulnerabilidades tempranamente evita correcciones costosas y complejas una vez que el software ya está avanzado o en producción[cite: 1271, 1275]."
+  },
+  {
+    "id": 212,
+    "question": "¿Cuál es la actividad de seguridad que se lleva a cabo durante la etapa de implementación del SDLC?",
+    "options": [
+      "a) Planificación de nuevos requisitos",
+      "b) Creación de documentación",
+      "c) Generación del método de amenazas",
+      "d) Aplicación de estándares de desarrollo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En la fase de implementación, es crucial seguir estándares de codificación segura para minimizar la introducción de fallos[cite: 1276, 1280]."
+  },
+  {
+    "id": 213,
+    "question": "¿Cuál de los siguientes no es un tipo de control de seguridad mencionado?",
+    "options": [
+      "a) Control de ciberseguridad",
+      "b) Control de hardware especializado",
+      "c) Control de seguridad física",
+      "d) Control de seguridad en la nube"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La guía describe controles físicos, digitales (ciberseguridad) y en la nube, pero no categoriza el 'hardware especializado' como un tipo de control estándar[cite: 1281, 1285]."
+  },
+  {
+    "id": 214,
+    "question": "Un usuario realiza una transferencia y espera que el monto sea exacto en emisor y receptor. ¿A qué requerimiento se refiere?",
+    "options": [
+      "a) No repudio",
+      "b) Autorización",
+      "c) Disponibilidad",
+      "d) Confidencialidad",
+      "e) Atomicidad",
+      "f) Integridad"
+    ],
+    "correctAnswer": 5,
+    "explanation": "La integridad asegura que la información no sea alterada de forma no autorizada durante su tránsito o procesamiento[cite: 1286, 1293]."
+  },
+  {
+    "id": 215,
+    "question": "¿Qué principio de seguridad se debe aplicar otorgando sólo los permisos necesarios a los usuarios?",
+    "options": [
+      "a) Privilegios máximos",
+      "b) Validación de entrada",
+      "c) Autenticación centralizada",
+      "d) Privilegios mínimos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El principio de privilegios mínimos limita el acceso de cada usuario estrictamente a lo necesario para su función[cite: 1294, 1298]."
+  },
+  {
+    "id": 216,
+    "question": "¿Qué requerimiento especifica qué información se devuelve al usuario en caso de error?",
+    "options": [
+      "a) Requerimiento de manejo de configuraciones",
+      "b) Requerimiento de manejo de errores",
+      "c) Requerimientos de autenticación",
+      "d) Requerimientos de integridad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Define cómo debe responder la aplicación ante fallos para evitar revelar detalles técnicos sensibles[cite: 1299, 1301]."
+  },
+  {
+    "id": 217,
+    "question": "¿Cómo se llama el proceso que garantiza que los datos no se interpreten como código ni eludan controles?",
+    "options": [
+      "a) Limitación",
+      "b) Sanitización",
+      "c) Sustitución",
+      "d) Refactoring",
+      "e) Validación de entrada",
+      "f) Recopilación"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La sanitización o desinfección limpia las entradas para prevenir que caracteres especiales ejecuten comandos maliciosos[cite: 1306, 1308]."
+  },
+  {
+    "id": 218,
+    "question": "Atacante obtiene credenciales, descarga información y borra historial. Según STRIDE, esto incluye:",
+    "options": [
+      "a) Spoofing, Information Disclosure y Repudiation",
+      "b) Information destruction",
+      "c) Resale of data",
+      "d) Sesión hijacking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El acceso con credenciales ajenas es Spoofing, la descarga es Information Disclosure y borrar el historial es Repudiation[cite: 1315, 1321]."
+  },
+  {
+    "id": 219,
+    "question": "En un cifrado asimétrico usado para proteger llaves simétricas, ¿qué llave se divulga libremente?",
+    "options": [
+      "a) Llave privada",
+      "b) Llave de cifrado",
+      "c) Llave de sellado",
+      "d) Llave única",
+      "e) Llave singular",
+      "f) Llave pública"
+    ],
+    "correctAnswer": 5,
+    "explanation": "La llave pública es la que puede compartirse con cualquier persona para que cifren datos dirigidos al dueño de la llave privada[cite: 1325, 1332]."
+  },
+  {
+    "id": 220,
+    "question": "¿Cómo puede un desarrollador prevenir la fijación de sesión?",
+    "options": [
+      "a) Usando un proxy de sesiones",
+      "b) Generando nuevos IDs de sesión al autenticar",
+      "c) Evitando el uso de contraseñas débiles",
+      "d) Reutilizando IDs de sesión previos"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Invalidar el ID de sesión previo y asignar uno nuevo tras el login impide que un atacante use un ID preestablecido[cite: 1333, 1335]."
+  },
+  {
+    "id": 221,
+    "question": "¿Qué técnica permite adivinar contraseñas mediante prueba y error?",
+    "options": [
+      "a) Secuestro de sesión",
+      "b) Cross-site scripting",
+      "c) Ataques de lógica",
+      "d) Fuerza bruta"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La fuerza bruta consiste en probar múltiples combinaciones hasta encontrar la correcta[cite: 1338, 1342]."
+  },
+  {
+    "id": 222,
+    "question": "Validar datos del usuario y usar consultas dinámicas sanitizadas, ¿logra impedir la amenaza de componentes obsoletos?",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 0,
+    "explanation": "Es falso; la validación previene Inyecciones, pero los componentes obsoletos se previenen con actualización y gestión de versiones[cite: 1343, 1345]."
+  },
+  {
+    "id": 223,
+    "question": "Implementar un máximo de intentos de autenticación y desactivar la cuenta temporalmente previene:",
+    "options": [
+      "a) Configuración incorrecta",
+      "b) Fallos de integridad",
+      "c) Inyección",
+      "d) SSRF",
+      "e) Errores de identificación y autenticación"
+    ],
+    "correctAnswer": 4,
+    "explanation": "Bloquear intentos fallidos protege contra ataques de fuerza bruta dirigidos a la identificación del usuario[cite: 1347, 1353]."
+  },
+  {
+    "id": 224,
+    "question": "¿Qué amenaza se produce cuando un desarrollador sube cambios sin validación rigurosa?",
+    "options": [
+      "a) Buffer overflow",
+      "b) Bombas lógicas",
+      "c) Robo de sesión",
+      "d) Análisis de código estático",
+      "e) Spyware",
+      "f) Revisión de código"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sin revisión, un desarrollador malintencionado podría insertar código (bombas lógicas) que se detone bajo ciertas condiciones[cite: 1355, 1358]."
+  },
+  {
+    "id": 225,
+    "question": "Configurar incorrectamente los permisos de una aplicación permitiendo acceso no autorizado es una vulnerabilidad de:",
+    "options": [
+      "a) Almacenamiento inseguro",
+      "b) Autenticación insegura",
+      "c) Configuración incorrecta de seguridad",
+      "d) Criptografía insuficiente"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Los errores en la asignación de permisos son fallos de configuración de seguridad básicos[cite: 1363, 1367]."
+  },
+  {
+    "id": 226,
+    "question": "Ante quejas sobre la complejidad de la interfaz en una app móvil, el diseñador debe:",
+    "options": [
+      "a) Simplificar el diseño y centrarse en funciones esenciales",
+      "b) Añadir más funcionalidades",
+      "c) Cambiar de híbrido a nativo",
+      "d) Optimizar el procesamiento"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La aceptabilidad psicológica y usabilidad sugieren que el diseño debe ser intuitivo y simple[cite: 1369, 1371]."
+  },
+  {
+    "id": 227,
+    "question": "Para una app compatible con dispositivos de bajo rendimiento y una interfaz sencilla, se recomienda:",
+    "options": [
+      "a) Funcionalidades avanzadas",
+      "b) Más funciones gráficas",
+      "c) Reemplazar con diseño web",
+      "d) Interfaz sencilla y eficiente"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Optimizar la interfaz asegura que el software sea funcional incluso en hardware limitado[cite: 1375, 1380]."
+  },
+  {
+    "id": 228,
+    "question": "Un atacante accede a flujos comerciales confidenciales sin restricción vía API. ¿Qué vulnerabilidad es?",
+    "options": [
+      "a) Consumo de recursos sin restricción",
+      "b) Acceso no autorizado a flujos sensibles",
+      "c) Autenticación rota",
+      "d) Autorización de nivel de propiedad rota"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Se refiere a la exposición de procesos de negocio críticos que carecen de controles de autorización[cite: 1381, 1384]."
+  },
+  {
+    "id": 229,
+    "question": "Demasiadas peticiones dirigidas a una API que ralentizan o detienen el servicio es un ataque de:",
+    "options": [
+      "a) Autenticación",
+      "b) Autorización",
+      "c) DoS / DDoS",
+      "d) Aprovechamiento de vulnerabilidades"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La saturación de recursos para impedir el acceso a usuarios legítimos es un ataque de denegación de servicio[cite: 1387, 1391]."
+  },
+  {
+    "id": 230,
+    "question": "¿Por qué es riesgoso codificar secretos directamente en el código de microservicios?",
+    "options": [
+      "a) Pueden quedar desprotegidos y mal administrados",
+      "b) Son fáciles de recuperar por el equipo de seguridad",
+      "c) Los microservicios son siempre inseguros",
+      "d) Se exponen en la red"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Los secretos embebidos en código son difíciles de rotar y pueden filtrarse en repositorios de versiones[cite: 1394, 1395]."
+  },
+  {
+    "id": 231,
+    "question": "¿Qué problema surge al implementar contenedores sin auditorías de seguridad regulares?",
+    "options": [
+      "a) Introducción de vulnerabilidades no detectadas",
+      "b) Funcionarán más rápido",
+      "c) No afectan el rendimiento",
+      "d) Ahorro de tiempo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La falta de auditorías permite que fallos en las imágenes o configuraciones pasen desapercibidos[cite: 1399, 1400]."
+  },
+  {
+    "id": 232,
+    "question": "Para gestionar eficientemente artefactos obsoletos que ocupan espacio en el repositorio CI, se debe:",
+    "options": [
+      "a) Migrar a repositorio público",
+      "b) Implementar DAST",
+      "c) Automatizar aprovisionamiento",
+      "d) Especificar condiciones de eliminación por tiempo o espacio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Establecer políticas de limpieza automática evita la acumulación de archivos innecesarios[cite: 1404, 1409]."
+  },
+  {
+    "id": 233,
+    "question": "¿Qué enfoque promueve OWASP para proteger la privacidad durante el desarrollo de IA?",
+    "options": [
+      "a) Datos anónimos solamente",
+      "b) Registros de auditoría",
+      "c) Revisión de políticas",
+      "d) Implementación de pruebas de privacidad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Realizar pruebas específicas de privacidad asegura que el manejo de datos cumpla con los estándares éticos y legales[cite: 1410, 1414]."
+  },
+  {
+    "id": 234,
+    "question": "Según el GDPR, ¿qué derecho permite obtener una copia de datos personales en formato legible por máquinas?",
+    "options": [
+      "a) Corrección",
+      "b) Acceso / portabilidad",
+      "c) Oposición",
+      "d) Eliminación"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El derecho de portabilidad asegura que el usuario pueda transferir sus datos entre servicios fácilmente[cite: 1415, 1417]."
+  },
+  {
+    "id": 235,
+    "question": "¿Qué práctica garantiza que los datos de entrenamiento representen adecuadamente a la población?",
+    "options": [
+      "a) Dashboards en tiempo real",
+      "b) OWASP ZAP",
+      "c) Validación de conjuntos de datos",
+      "d) Pruebas de caja negra"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Validar los datasets ayuda a detectar y corregir sesgos que podrían afectar la imparcialidad del modelo[cite: 1420, 1423]."
+  },
+  {
+    "id": 236,
+    "question": "Para evitar que la información sea extraída, el GDPR exige:",
+    "options": [
+      "a) Registro de base legal",
+      "b) Auditorías periódicas",
+      "c) Aprendizaje federado",
+      "d) Especificación de finalidad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La especificación de finalidad limita el uso de los datos a lo estrictamente pactado con el usuario[cite: 1425, 1429]."
+  },
+  {
+    "id": 237,
+    "question": "Si una startup quiere reutilizar datos financieros para marketing publicitario, ¿qué medida adicional debe tomar?",
+    "options": [
+      "a) Auditorías",
+      "b) Solicitar consentimiento explícito para el nuevo uso",
+      "c) Almacenamiento descentralizado",
+      "d) Limitar el acceso"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Un nuevo propósito de tratamiento requiere una nueva autorización del titular de los datos[cite: 1430, 1433]."
+  },
+  {
+    "id": 238,
+    "question": "¿Qué se necesita para garantizar los requisitos de auditoría?",
+    "options": [
+      "a) Rastrear y registrar acciones específicas",
+      "b) Contraseñas seguras",
+      "c) Deshabilitar modificaciones",
+      "d) Monitorear solo usuarios no autorizados"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La auditoría depende de la capacidad de reconstruir eventos mediante registros detallados de actividad[cite: 1436, 1437]."
+  },
+  {
+    "id": 239,
+    "question": "¿Qué tarea de seguridad se lleva a cabo en la fase de diseño del SDLC?",
+    "options": [
+      "a) Desarrollar pruebas de verificación",
+      "b) Crear el modelo de amenazas",
+      "c) Aplicar pruebas dinámicas",
+      "d) Estándares de codificación"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El modelado de amenazas se realiza en el diseño para anticipar fallos antes de escribir código[cite: 1441, 1443]."
+  },
+  {
+    "id": 240,
+    "question": "Documentos con extensión desconocida y mensaje pidiendo pago para desbloquear. ¿Qué malware es?",
+    "options": [
+      "a) Adware",
+      "b) Criptojacking",
+      "c) Ransomware",
+      "d) Phishing",
+      "e) PUP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El ransomware secuestra la información mediante cifrado y exige un pago por el rescate[cite: 1446, 1452]."
+  },
+  {
+    "id": 241,
+    "question": "¿Cuáles de las siguientes prácticas de codificación son útiles para simplificar el código?",
+    "options": [
+      "a) Los procesos deben tener varios puntos de entrada y salida",
+      "b) Usar múltiples funciones pequeñas y simples en lugar de una función compleja",
+      "c) El software debe usar acrónimos y abreviaturas para reducir líneas",
+      "d) Evitar ambigüedades, suposiciones ocultas e instrucciones GoTo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dividir el código en funciones pequeñas y evitar instrucciones como GoTo facilita la revisión y reduce la probabilidad de errores lógicos[cite: 1458, 1461]."
+  },
+  {
+    "id": 242,
+    "question": "¿Qué acción puede prevenir vulnerabilidades al trabajar con bibliotecas de terceros?",
+    "options": [
+      "a) Usar una sola biblioteca",
+      "b) Compartir bibliotecas con otros desarrolladores",
+      "c) No usar bibliotecas externas",
+      "d) Mantener las bibliotecas actualizadas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La actualización constante es la única forma de mitigar vulnerabilidades conocidas en dependencias externas[cite: 1466]."
+  },
+  {
+    "id": 243,
+    "question": "¿Cómo se denomina a la causa de una brecha de seguridad que proviene de la implementación o la arquitectura?",
+    "options": [
+      "a) Vulnerabilidad",
+      "b) Exploit",
+      "c) Error",
+      "d) Defecto",
+      "e) Ataque",
+      "f) Amenaza"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Un defecto es una falla en el diseño o la construcción que puede convertirse en una vulnerabilidad explotable[cite: 1472]."
+  },
+  {
+    "id": 244,
+    "question": "¿Cuál es la metodología cuantitativa que toma el promedio de ponderaciones de ciertas categorías para valorar la amenaza?",
+    "options": [
+      "a) STRIDE",
+      "b) CIAAAA",
+      "c) Modelado de amenazas",
+      "d) SLE",
+      "e) ARO",
+      "f) DREAD"
+    ],
+    "correctAnswer": 5,
+    "explanation": "DREAD promedia cinco categorías (Daño, Reproducibilidad, Explotabilidad, Usuarios afectados y Descubrimiento) para calcular el riesgo[cite: 1482]."
+  },
+  {
+    "id": 245,
+    "question": "En un cifrado asimétrico usado para proteger llaves simétricas, ¿cuál es la llave que se mantiene en secreto?",
+    "options": [
+      "a) Llave privada",
+      "b) Llave de cifrado",
+      "c) Llave de sellado",
+      "d) Llave pública"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La llave privada nunca debe compartirse, ya que es la única capaz de descifrar lo que se cifró con la llave pública[cite: 1486]."
+  },
+  {
+    "id": 246,
+    "question": "¿Qué diferencia al fuzzing inteligente del tonto?",
+    "options": [
+      "a) Genera datos según un protocolo o formato",
+      "b) Utiliza listas de diccionario",
+      "c) Su capacidad para modificar datos aleatorios",
+      "d) Cubre todas las combinaciones posibles"
+    ],
+    "correctAnswer": 0,
+    "explanation": "El fuzzing inteligente entiende la estructura de los datos esperados, lo que lo hace más efectivo para encontrar fallas profundas[cite: 1493]."
+  },
+  {
+    "id": 247,
+    "question": "¿Qué tipo de prueba inyecta datos aleatorios para evaluar el comportamiento del sistema?",
+    "options": [
+      "a) Validación de entradas",
+      "b) Fijación de sesión",
+      "c) Fuzzing",
+      "d) Smart fuzzing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "El fuzzing es una técnica de prueba de software automatizada que provee datos inválidos o inesperados como entradas[cite: 1500]."
+  },
+  {
+    "id": 248,
+    "question": "¿Dejar la configuración inicial para mostrar mensajes detallados impide que se materialice una amenaza de configuración incorrecta?",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 0,
+    "explanation": "Falso. Mostrar mensajes detallados en producción es una configuración insegura que ayuda a los atacantes[cite: 1504]."
+  },
+  {
+    "id": 249,
+    "question": "¿Qué tipo de amenaza se previene usando componentes de terceros de fuentes oficiales y manteniéndolos actualizados?",
+    "options": [
+      "a) Errores de registro y supervisión",
+      "b) Falsificación de solicitudes del lado del servidor",
+      "c) Componentes vulnerables y obsoletos",
+      "d) Configuración incorrecta de seguridad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Estas prácticas aseguran que no se utilicen bibliotecas con fallos de seguridad conocidos[cite: 1510]."
+  },
+  {
+    "id": 250,
+    "question": "¿Qué debería utilizar un cliente para implementar un sistema de reservas en línea con sincronización en tiempo real?",
+    "options": [
+      "a) Aplicación híbrida sin almacenamiento remoto",
+      "b) Procesamiento en el dispositivo",
+      "c) Conexión con servicios basados en la nube",
+      "d) Desarrollo nativo con APIs básicas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La nube proporciona la infraestructura necesaria para el manejo de datos centralizados y sincronización inmediata[cite: 1517]."
+  },
+  {
+    "id": 251,
+    "question": "¿Qué categoría establece que la aplicación debe contar con un mecanismo para hacer cumplir las actualizaciones?",
+    "options": [
+      "a) MASVS-CRYPTO",
+      "b) MASVS-DEVOPS",
+      "c) MASVS-NETWORK",
+      "d) MASVS-AUTH"
+    ],
+    "correctAnswer": 1,
+    "explanation": "MASVS-DEVOPS incluye el control sobre los mecanismos de actualización y despliegue seguro de la app[cite: 1521]."
+  },
+  {
+    "id": 252,
+    "question": "¿Qué categoría establece que la aplicación debe validar y desinfectar todas las entradas que no son de confianza?",
+    "options": [
+      "a) MASVS-CRYPTO",
+      "b) MASVS-DEVOPS",
+      "c) MASVS-NETWORK",
+      "d) MASVS-CODE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "MASVS-CODE define los requisitos de calidad y seguridad a nivel de codificación, incluyendo la sanitización[cite: 1532]."
+  },
+  {
+    "id": 253,
+    "question": "¿Qué control valida que el sistema operativo no se ha visto comprometido (root/jailbreak)?",
+    "options": [
+      "a) MASVS-CRYPTO",
+      "b) MASVS-DEVOPS",
+      "c) MASVS-NETWORK",
+      "d) MASVS-RESILIENCE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La resiliencia busca que la aplicación pueda confiar en la seguridad del entorno donde se ejecuta[cite: 1539]."
+  },
+  {
+    "id": 254,
+    "question": "¿Cuál es la solución principal para prevenir ataques SSRF?",
+    "options": [
+      "a) Hacer uso de bibliotecas de URLs antiguas",
+      "b) Deshabilitar la autenticación de usuarios",
+      "c) Implementar una red de contenedores",
+      "d) Validar y sanear entradas del usuario"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Validar estrictamente las URLs y destinos que el servidor puede solicitar previene el abuso del servidor[cite: 1544]."
+  },
+  {
+    "id": 255,
+    "question": "¿Cómo previene una API Gateway la sobrecarga de servicios?",
+    "options": [
+      "a) Proporcionando acceso a todos los servicios sin restricciones",
+      "b) Limitando el número de solicitudes entrantes",
+      "c) Desactivando todos los servicios internos",
+      "d) Permitiendo múltiples solicitudes sin filtrado"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El limitador de velocidad (rate limiting) asegura que los servicios internos no colapsen por exceso de tráfico[cite: 1547]."
+  },
+  {
+    "id": 256,
+    "question": "¿Cómo se puede mitigar el consumo no restringido de recursos en una API?",
+    "options": [
+      "a) Implementando límites y cuotas de uso",
+      "b) Permitiendo acceso ilimitado",
+      "c) No limitando la velocidad de acceso",
+      "d) Eliminando todas las peticiones de los usuarios"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Las cuotas por usuario o aplicación garantizan una distribución justa de los recursos del sistema[cite: 1551]."
+  },
+  {
+    "id": 257,
+    "question": "Si una API no controla autorizaciones para acceder a datos sensibles, la vulnerabilidad explotada es:",
+    "options": [
+      "a) Consumo de recursos sin restricción",
+      "b) Acceso no autorizado a flujos sensibles",
+      "c) Autorización de función rota",
+      "d) Autenticación rota"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Este fallo permite que atacantes accedan a datos o procesos que requieren permisos específicos[cite: 1557]."
+  },
+  {
+    "id": 258,
+    "question": "¿Qué requerimiento se ve afectado si un cliente tiene acceso a recursos que no deberían estar a su disposición (fuga de datos)?",
+    "options": [
+      "a) Autorización",
+      "b) Logging",
+      "c) Autenticación",
+      "d) Disponibilidad",
+      "e) Confidencialidad"
+    ],
+    "correctAnswer": 4,
+    "explanation": "La confidencialidad se rompe cuando información privada es accesible por entidades no autorizadas[cite: 1567]."
+  },
+  {
+    "id": 259,
+    "question": "¿Qué debe hacerse para garantizar la seguridad al actualizar imágenes de contenedor?",
+    "options": [
+      "a) Utilizar imágenes sin validación",
+      "b) Descargar imágenes de fuentes no verificadas",
+      "c) Asegurarse de que las capas de runtime y sistema operativo estén actualizadas",
+      "d) Mantener imágenes antiguas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mantener las capas actualizadas reduce la presencia de vulnerabilidades conocidas en el entorno de ejecución[cite: 1571]."
+  },
+  {
+    "id": 260,
+    "question": "¿Qué enfoque utiliza scripts automatizados para aprovisionar servidores y bases de datos?",
+    "options": [
+      "a) Infraestructura como código (IaC)",
+      "b) Consistencia operativa",
+      "c) DevSecOps",
+      "d) Administración de artefactos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IaC permite gestionar la infraestructura con la misma disciplina que el código de la aplicación[cite: 1574]."
+  },
+  {
+    "id": 261,
+    "question": "¿Qué riesgo enfrenta una empresa al implementar un modelo de IA entrenado con datos imprecisos?",
+    "options": [
+      "a) El modelo será 100% confiable",
+      "b) Tomará decisiones basadas en patrones defectuosos",
+      "c) Se ajustará automáticamente sin afectar resultados",
+      "d) Será más seguro"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La calidad de los datos de entrenamiento determina la validez y precisión de las decisiones del modelo[cite: 1581]."
+  },
+  {
+    "id": 262,
+    "question": "¿Qué debió hacer una empresa que empezó a usar datos de ubicación para publicidad sin haberlo informado inicialmente?",
+    "options": [
+      "a) Anonimizar los datos de ubicación",
+      "b) Usar los datos sin informar (el consentimiento original cubre todo)",
+      "c) Obtener el consentimiento explícito para el nuevo uso",
+      "d) Implementar auditorías"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Los cambios en la finalidad del tratamiento de datos requieren una nueva autorización del titular[cite: 1588]."
+  },
+  {
+    "id": 263,
+    "question": "¿Cuál es el enfoque principal al desplazar la seguridad 'a la derecha'?",
+    "options": [
+      "a) Identificar fallos antes de desarrollo",
+      "b) Evitar pruebas manuales",
+      "c) Detectar vulnerabilidades en producción",
+      "d) Hacer auditorías exclusivas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mientras el 'Shift Left' previene errores, el 'Shift Right' se enfoca en el monitoreo y seguridad del entorno real[cite: 1593]."
+  },
+  {
+    "id": 264,
+    "question": "¿Cuál de los siguientes es un control de seguridad digital?",
+    "options": [
+      "a) Sistemas de prevención de intrusiones (IPS)",
+      "b) Software antivirus",
+      "c) Sensores de detección física",
+      "d) Mitigación DDoS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Un IPS es un control digital activo que inspecciona el tráfico de red para bloquear amenazas[cite: 1596]."
+  },
+  {
+    "id": 265,
+    "question": "¿Qué problema surge al abordar la seguridad únicamente en fases avanzadas del SDLC?",
+    "options": [
+      "a) Mayor complejidad del diseño",
+      "b) Incremento en los costos y tiempos de corrección",
+      "c) Reducción de la confidencialidad",
+      "d) Mejora la eficiencia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Corregir un error en fases finales es drásticamente más caro que hacerlo en la etapa de requisitos[cite: 1602]."
+  },
+  {
+    "id": 266,
+    "question": "¿Qué tipo de vulnerabilidad puede detectarse solo en producción?",
+    "options": [
+      "a) Errores de compilación",
+      "b) Deficiencias en arquitectura",
+      "c) Vulnerabilidades relacionadas con la red o el tráfico en vivo",
+      "d) Defectos en la documentación"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ciertos fallos solo se manifiestan bajo las condiciones reales de carga y conectividad del servidor[cite: 1608]."
+  },
+  {
+    "id": 267,
+    "question": "¿Qué técnica transforma el código fuente para volverlo ilegible y evitar la ingeniería inversa?",
+    "options": [
+      "a) Ofuscación",
+      "b) Copias de seguridad",
+      "c) Cifrado simétrico",
+      "d) Hasheo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La ofuscación dificulta que un atacante entienda la lógica del software tras obtener el binario[cite: 1611]."
+  },
+  {
+    "id": 268,
+    "question": "En STRIDE, ¿cuáles de las siguientes forman parte del acrónimo? (Selección múltiple)",
+    "options": [
+      "a) Expotation",
+      "b) Spoofing",
+      "c) Elevation of privileges",
+      "d) Information disclosure"
+    ],
+    "correctAnswer": [1, 2, 3],
+    "explanation": "Spoofing (Suplantación), Elevation of privileges (Elevación de privilegios) e Information disclosure (Exposición de información) son pilares de STRIDE[cite: 1620, 1621, 1622]."
+  },
+  {
+    "id": 269,
+    "question": "En STRIDE, ¿cuáles de las siguientes forman parte del acrónimo? (Selección múltiple)",
+    "options": [
+      "a) Denial of service",
+      "b) Repudiation",
+      "c) Tampering",
+      "d) Resale of data"
+    ],
+    "correctAnswer": [0, 1, 2],
+    "explanation": "Denial of service (Denegación de servicio), Repudiation (Repudio) y Tampering (Manipulación) completan el modelo STRIDE[cite: 1628, 1630, 1632]."
+  },
+  {
+    "id": 270,
+    "question": "¿Cómo se debe manejar una sesión una vez que el usuario cierra la ventana del navegador?",
+    "options": [
+      "a) Mantener la sesión activa por seguridad",
+      "b) Abandonar la sesión explícitamente",
+      "c) Pasar la sesión a otro usuario",
+      "d) Bloquear la cuenta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cerrar la sesión de forma explícita en el servidor previene que el ID de sesión sea reutilizado[cite: 1635]."
+  },
+  {
+    "id": 271,
+    "question": "¿Qué implica el secuestro de sesión?",
+    "options": [
+      "a) Forzar al usuario a cerrar sesión",
+      "b) Manipulación de contraseñas",
+      "c) Obtención del ID de sesión para suplantar al usuario",
+      "d) Creación de un ID de sesión en el servidor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Si un atacante roba el token de sesión activo, puede acceder a la cuenta sin conocer la contraseña[cite: 1641]."
+  },
+  {
+    "id": 272,
+    "question": "¿Es posible que una arquitectura que no valida solicitudes en capas profundas cause amenazas de SSRF?",
+    "options": ["a) Falso", "b) Verdadero"],
+    "correctAnswer": 1,
+    "explanation": "Verdadero. Si las capas internas confían ciegamente en el frontend, un atacante puede forzar peticiones internas maliciosas[cite: 1648]."
+  },
+  {
+    "id": 273,
+    "question": "Manejar la lógica de negocio principalmente en el servidor cumple con el principio de:",
+    "options": [
+      "a) Economía de mecanismos",
+      "b) Menor privilegio",
+      "c) Diseño abierto",
+      "d) Mínima exposición"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Evita exponer reglas sensibles y algoritmos en el lado del cliente, donde son fáciles de inspeccionar[cite: 1657]."
+  },
+  {
+    "id": 274,
+    "question": "¿Qué solución se recomienda para aplicaciones móviles que requieren cálculos que superan la capacidad del dispositivo?",
+    "options": [
+      "a) Reducir la funcionalidad",
+      "b) Procesar directamente en el dispositivo",
+      "c) Evitar cálculos complejos",
+      "d) Mover el procesamiento a la nube"
+    ],
+    "correctAnswer": 3,
+    "explanation": "El procesamiento remoto permite ofrecer funciones potentes en dispositivos con hardware limitado[cite: 1662]."
+  },
+  {
+    "id": 275,
+    "question": "¿Qué implica el control MASVS-CODE para la seguridad de la aplicación?",
+    "options": [
+      "a) Proteger contraseñas con encriptación fuerte",
+      "b) Validar y desinfectar todas las entradas no confiables",
+      "c) Mejorar la interfaz gráfica",
+      "d) Permitir acceso sin restricciones"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Este control se centra en asegurar que el código procese datos de forma segura para evitar inyecciones y otros ataques[cite: 1665]."
+  },
+  {
+    "id": 276,
+    "question": "Una empresa quiere aprovechar características específicas del hardware de los dispositivos, como sensores y cámaras. ¿Qué enfoque debe elegir? [cite: 3435]",
+    "options": [
+      "a) Uso exclusivo de APIs en la nube",
+      "b) Desarrollo nativo",
+      "c) Desarrollo híbrido",
+      "d) Desarrollo web puro"
+    ],
+    "correctAnswer": 1,
+    "explanation": "El desarrollo nativo permite el acceso más directo y eficiente a las funciones de hardware como la cámara y los sensores[cite: 3437]."
+  },
+  {
+    "id": 277,
+    "question": "Una aplicación móvil se lanza con configuraciones de seguridad débiles, protocolos de comunicación inseguros y características de depuración habilitadas. ¿Qué amenaza se describe? [cite: 3440, 3441]",
+    "options": [
+      "a) Controles de privacidad inadecuados",
+      "b) Configuración incorrecta de seguridad",
+      "c) Uso inadecuado de credenciales",
+      "d) Comunicación insegura",
+      "e) Validación de entrada/salida insuficiente",
+      "f) Autenticación/autorización insegura"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lanzar una aplicación con valores predeterminados inseguros y sin deshabilitar la depuración es un ejemplo de configuración incorrecta de seguridad[cite: 3444]."
+  },
+  {
+    "id": 278,
+    "question": "¿Qué tipo de errores deben evitarse en los registros de error de una API? [cite: 3449]",
+    "options": [
+      "a) Mensajes de error genéricos",
+      "b) No registrar errores",
+      "c) Mostrar información detallada sobre el servidor y la base de datos",
+      "d) Registrando sólo información de tráfico"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mostrar información técnica detallada en los errores puede exponer la arquitectura interna a posibles atacantes[cite: 3452]."
+  },
+  {
+    "id": 279,
+    "question": "¿Por qué es esencial la validación de entrada en una API Gateway? [cite: 3454]",
+    "options": [
+      "a) Para acelerar la respuesta de la API",
+      "b) Para mejorar la velocidad de las respuestas",
+      "c) Para permitir todas las solicitudes sin restricciones",
+      "d) Para asegurar que todos los datos de entrada sean correctos y seguros"
+    ],
+    "correctAnswer": 3,
+    "explanation": "La validación en la puerta de enlace asegura que los datos sean seguros antes de que lleguen a los servicios internos[cite: 3458]."
+  },
+  {
+    "id": 280,
+    "question": "¿Qué debe hacer un desarrollador si se descubre un acceso no autorizado a una API? [cite: 3459]",
+    "options": [
+      "a) No permitir ninguna entrada del cliente",
+      "b) Aplicar reglas WAF para bloquear el acceso",
+      "c) Validar nuevamente las URLS",
+      "d) Ignorar la configuración de firewall"
+    ],
+    "correctAnswer": 1,
+    "explanation": "La implementación de reglas en un Firewall de Aplicaciones Web (WAF) es una medida efectiva para bloquear accesos detectados como maliciosos[cite: 3461]."
+  },
+  {
+    "id": 281,
+    "question": "Dejar APIs vulnerables porque los atacantes pueden manipular a proveedores externos se refiere a: [cite: 3464]",
+    "options": [
+      "a) Autorización de nivel de propiedad de objeto roto",
+      "b) Falsificación de solicitudes del lado del servidor",
+      "c) Configuración incorrecta de seguridad",
+      "d) Autorización de nivel de función rota",
+      "e) Consumo inseguro de API",
+      "f) Acceso sin restricciones a flujos comerciales sensibles"
+    ],
+    "correctAnswer": 4,
+    "explanation": "Confiar ciegamente en proveedores externos sin aplicar estándares estrictos se define como consumo inseguro de API[cite: 3470]."
+  },
+  {
+    "id": 282,
+    "question": "Confiar en los datos recibidos de proveedores de renombre sin implementar políticas estrictas es una categoría de: [cite: 3472, 3473]",
+    "options": [
+      "a) Configuración incorrecta de seguridad",
+      "b) Acceso sin restricciones a flujos comerciales sensibles",
+      "c) Consumo inseguro de API",
+      "d) Autorización de nivel de propiedad de objeto roto",
+      "e) Falsificación de solicitudes del lado del servidor",
+      "f) Autorización de nivel de función rota"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Esta vulnerabilidad ocurre cuando los desarrolladores relajan los controles de seguridad al trabajar con terceros conocidos[cite: 3477]."
+  },
+  {
+    "id": 283,
+    "question": "Un equipo decide utilizar contenedores sin cifrado. ¿Cuál es el riesgo? [cite: 3481]",
+    "options": [
+      "a) El contenedor será más rápido",
+      "b) Los contenedores serán más fáciles de manejar",
+      "c) Exposición de datos confidenciales y acceso no autorizado",
+      "d) No habrá vulnerabilidades"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La falta de cifrado en contenedores puede llevar a la filtración de información sensible[cite: 3484]."
+  },
+  {
+    "id": 284,
+    "question": "¿Qué debe hacer un equipo de operaciones al detectar un posible problema durante una incidencia de soporte? [cite: 3486]",
+    "options": [
+      "a) Resolver el problema de manera inmediata",
+      "b) Crear un ticket para su investigación",
+      "c) Enviar una alerta al equipo de desarrollo para su revisión",
+      "d) Ignorar el problema si no parece grave"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En un entorno colaborativo, es vital alertar al equipo de desarrollo para una revisión profunda del problema detectado[cite: 3489]."
+  },
+  {
+    "id": 285,
+    "question": "¿Qué se debe usar para gestionar y versionar configuraciones de infraestructura de forma precisa? [cite: 3491, 3492]",
+    "options": [
+      "a) Gestión sin control de versiones",
+      "b) Seguimiento manual",
+      "c) No utilizar herramientas de gestión",
+      "d) Infraestructura como Código (IaC)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "IaC permite el seguimiento y versionado de la infraestructura de la misma manera que el código de la aplicación[cite: 3496]."
+  },
+  {
+    "id": 286,
+    "question": "¿Qué técnica ayuda a proteger la privacidad en el entrenamiento de modelos? [cite: 3497]",
+    "options": [
+      "a) Técnicas de anonimización",
+      "b) Pruebas adversariales",
+      "c) Implementación de dashboards",
+      "d) Análisis de impacto de privacidad"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La anonimización es fundamental para proteger la identidad de los usuarios cuyos datos entrenan la IA[cite: 3498]."
+  },
+  {
+    "id": 287,
+    "question": "Una empresa expone datos de ubicación por permitir acceso sin restricciones a su personal administrativo. ¿Qué medida mitiga esto? [cite: 3502]",
+    "options": [
+      "a) Limitar el acceso a los datos sólo a quienes lo necesiten",
+      "b) Anonimizar los datos de ubicación",
+      "c) Implementar aprendizaje federado",
+      "d) Informar mejor a los usuarios sobre la recopilación de sus datos"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La restricción de acceso basada en la necesidad de conocer reduce el riesgo de exposición interna[cite: 3504]."
+  },
+  {
+    "id": 288,
+    "question": "¿Por qué un modelo de IA para predicción delictiva basado en demografía puede ser ilegal bajo la Ley Europea de IA? [cite: 3508, 3509]",
+    "options": [
+      "a) No se realizó un análisis ético",
+      "b) Los datos no están anonimizados",
+      "c) Involucra un alto riesgo para los derechos humanos y la equidad social",
+      "d) No se utiliza aprendizaje federado"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ciertos usos de la IA son considerados de alto riesgo por su potencial impacto negativo en la equidad social y derechos fundamentales[cite: 3513]."
+  },
+  {
+    "id": 289,
+    "question": "¿Cómo se conoce al principio de implementar medidas de seguridad en cada capa de la aplicación? [cite: 3515]",
+    "options": [
+      "a) Economía de mecanismos",
+      "b) Fallo seguro",
+      "c) Defensa en profundidad",
+      "d) Diseño abierto",
+      "e) Separación de responsabilidades",
+      "f) Menor privilegio"
+    ],
+    "correctAnswer": 2,
+    "explanation": "La defensa en profundidad utiliza múltiples capas de protección para prevenir infiltraciones[cite: 3519]."
+  },
+  {
+    "id": 290,
+    "question": "¿Qué función realiza la administración de configuraciones? [cite: 3523]",
+    "options": [
+      "a) Supervisar artefactos y componentes",
+      "b) Limitar revisiones técnicas",
+      "c) Gestionar sólo cambios en la base de datos",
+      "d) Proteger exclusivamente bibliotecas del sistema"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Su función principal es el control y supervisión de todos los artefactos y componentes del desarrollo[cite: 3524]."
+  },
+  {
+    "id": 291,
+    "question": "Si una cuenta SaaS tiene acceso no supervisado a la gestión, ¿qué recomendación debe seguir el cliente? [cite: 3528, 3529]",
+    "options": [
+      "a) Usar herramientas SAST",
+      "b) Autorizar aprovisionamiento",
+      "c) Implementar procesos DevSecOps",
+      "d) Supervisar y controlar estrictamente los privilegios de acceso"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Es crítico mantener un control estricto sobre quién puede acceder a la consola de administración del servicio SaaS[cite: 3534]."
+  }
+]
